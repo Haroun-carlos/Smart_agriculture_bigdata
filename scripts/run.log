@@ -1,0 +1,300 @@
+:: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.mongodb.spark#mongo-spark-connector_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-45abeaf0-121c-4626-8cbd-4bc0b235459b;1.0
+	confs: [default]
+	found org.mongodb.spark#mongo-spark-connector_2.12;10.3.0 in central
+	found org.mongodb#mongodb-driver-sync;4.8.2 in central
+	[4.8.2] org.mongodb#mongodb-driver-sync;[4.8.1,4.8.99)
+	found org.mongodb#bson;4.8.2 in central
+	found org.mongodb#mongodb-driver-core;4.8.2 in central
+	found org.mongodb#bson-record-codec;4.8.2 in central
+:: resolution report :: resolve 1488ms :: artifacts dl 42ms
+	:: modules in use:
+	org.mongodb#bson;4.8.2 from central in [default]
+	org.mongodb#bson-record-codec;4.8.2 from central in [default]
+	org.mongodb#mongodb-driver-core;4.8.2 from central in [default]
+	org.mongodb#mongodb-driver-sync;4.8.2 from central in [default]
+	org.mongodb.spark#mongo-spark-connector_2.12;10.3.0 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   5   |   1   |   0   |   0   ||   5   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-45abeaf0-121c-4626-8cbd-4bc0b235459b
+	confs: [default]
+	0 artifacts copied, 5 already retrieved (0kB/18ms)
+26/01/12 17:59:49 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/01/12 17:59:51 INFO SparkContext: Running Spark version 3.5.0
+26/01/12 17:59:51 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/01/12 17:59:51 INFO SparkContext: Java version 11.0.20.1
+26/01/12 17:59:51 INFO ResourceUtils: ==============================================================
+26/01/12 17:59:51 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/01/12 17:59:51 INFO ResourceUtils: ==============================================================
+26/01/12 17:59:51 INFO SparkContext: Submitted application: SmartAgriAnalytics
+26/01/12 17:59:51 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/01/12 17:59:51 INFO ResourceProfile: Limiting resource is cpu
+26/01/12 17:59:51 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/01/12 17:59:51 INFO SecurityManager: Changing view acls to: root
+26/01/12 17:59:51 INFO SecurityManager: Changing modify acls to: root
+26/01/12 17:59:51 INFO SecurityManager: Changing view acls groups to: 
+26/01/12 17:59:51 INFO SecurityManager: Changing modify acls groups to: 
+26/01/12 17:59:51 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/01/12 17:59:51 INFO Utils: Successfully started service 'sparkDriver' on port 45699.
+26/01/12 17:59:51 INFO SparkEnv: Registering MapOutputTracker
+26/01/12 17:59:51 INFO SparkEnv: Registering BlockManagerMaster
+26/01/12 17:59:51 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/01/12 17:59:51 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/01/12 17:59:51 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/01/12 17:59:52 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-f16af186-e5d0-4222-97df-47dcf6fb763f
+26/01/12 17:59:52 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/01/12 17:59:52 INFO SparkEnv: Registering OutputCommitCoordinator
+26/01/12 17:59:52 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/01/12 17:59:52 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/01/12 17:59:52 INFO SparkContext: Added JAR file:///root/.ivy2/jars/org.mongodb.spark_mongo-spark-connector_2.12-10.3.0.jar at spark://22a4ef9e2b62:45699/jars/org.mongodb.spark_mongo-spark-connector_2.12-10.3.0.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO SparkContext: Added JAR file:///root/.ivy2/jars/org.mongodb_mongodb-driver-sync-4.8.2.jar at spark://22a4ef9e2b62:45699/jars/org.mongodb_mongodb-driver-sync-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO SparkContext: Added JAR file:///root/.ivy2/jars/org.mongodb_bson-4.8.2.jar at spark://22a4ef9e2b62:45699/jars/org.mongodb_bson-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO SparkContext: Added JAR file:///root/.ivy2/jars/org.mongodb_mongodb-driver-core-4.8.2.jar at spark://22a4ef9e2b62:45699/jars/org.mongodb_mongodb-driver-core-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO SparkContext: Added JAR file:///root/.ivy2/jars/org.mongodb_bson-record-codec-4.8.2.jar at spark://22a4ef9e2b62:45699/jars/org.mongodb_bson-record-codec-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO SparkContext: Added file file:///root/.ivy2/jars/org.mongodb.spark_mongo-spark-connector_2.12-10.3.0.jar at file:///root/.ivy2/jars/org.mongodb.spark_mongo-spark-connector_2.12-10.3.0.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO Utils: Copying /root/.ivy2/jars/org.mongodb.spark_mongo-spark-connector_2.12-10.3.0.jar to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb.spark_mongo-spark-connector_2.12-10.3.0.jar
+26/01/12 17:59:52 INFO SparkContext: Added file file:///root/.ivy2/jars/org.mongodb_mongodb-driver-sync-4.8.2.jar at file:///root/.ivy2/jars/org.mongodb_mongodb-driver-sync-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO Utils: Copying /root/.ivy2/jars/org.mongodb_mongodb-driver-sync-4.8.2.jar to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_mongodb-driver-sync-4.8.2.jar
+26/01/12 17:59:52 INFO SparkContext: Added file file:///root/.ivy2/jars/org.mongodb_bson-4.8.2.jar at file:///root/.ivy2/jars/org.mongodb_bson-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO Utils: Copying /root/.ivy2/jars/org.mongodb_bson-4.8.2.jar to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_bson-4.8.2.jar
+26/01/12 17:59:52 INFO SparkContext: Added file file:///root/.ivy2/jars/org.mongodb_mongodb-driver-core-4.8.2.jar at file:///root/.ivy2/jars/org.mongodb_mongodb-driver-core-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO Utils: Copying /root/.ivy2/jars/org.mongodb_mongodb-driver-core-4.8.2.jar to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_mongodb-driver-core-4.8.2.jar
+26/01/12 17:59:52 INFO SparkContext: Added file file:///root/.ivy2/jars/org.mongodb_bson-record-codec-4.8.2.jar at file:///root/.ivy2/jars/org.mongodb_bson-record-codec-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO Utils: Copying /root/.ivy2/jars/org.mongodb_bson-record-codec-4.8.2.jar to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_bson-record-codec-4.8.2.jar
+26/01/12 17:59:52 INFO Executor: Starting executor ID driver on host 22a4ef9e2b62
+26/01/12 17:59:52 INFO Executor: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/01/12 17:59:52 INFO Executor: Java version 11.0.20.1
+26/01/12 17:59:52 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/01/12 17:59:52 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@4a859e72 for default.
+26/01/12 17:59:52 INFO Executor: Fetching file:///root/.ivy2/jars/org.mongodb_bson-record-codec-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO Utils: /root/.ivy2/jars/org.mongodb_bson-record-codec-4.8.2.jar has been previously copied to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_bson-record-codec-4.8.2.jar
+26/01/12 17:59:52 INFO Executor: Fetching file:///root/.ivy2/jars/org.mongodb_mongodb-driver-sync-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO Utils: /root/.ivy2/jars/org.mongodb_mongodb-driver-sync-4.8.2.jar has been previously copied to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_mongodb-driver-sync-4.8.2.jar
+26/01/12 17:59:52 INFO Executor: Fetching file:///root/.ivy2/jars/org.mongodb.spark_mongo-spark-connector_2.12-10.3.0.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO Utils: /root/.ivy2/jars/org.mongodb.spark_mongo-spark-connector_2.12-10.3.0.jar has been previously copied to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb.spark_mongo-spark-connector_2.12-10.3.0.jar
+26/01/12 17:59:52 INFO Executor: Fetching file:///root/.ivy2/jars/org.mongodb_bson-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO Utils: /root/.ivy2/jars/org.mongodb_bson-4.8.2.jar has been previously copied to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_bson-4.8.2.jar
+26/01/12 17:59:52 INFO Executor: Fetching file:///root/.ivy2/jars/org.mongodb_mongodb-driver-core-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO Utils: /root/.ivy2/jars/org.mongodb_mongodb-driver-core-4.8.2.jar has been previously copied to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_mongodb-driver-core-4.8.2.jar
+26/01/12 17:59:52 INFO Executor: Fetching spark://22a4ef9e2b62:45699/jars/org.mongodb_bson-record-codec-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:52 INFO TransportClientFactory: Successfully created connection to 22a4ef9e2b62/172.18.0.2:45699 after 58 ms (0 ms spent in bootstraps)
+26/01/12 17:59:52 INFO Utils: Fetching spark://22a4ef9e2b62:45699/jars/org.mongodb_bson-record-codec-4.8.2.jar to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/fetchFileTemp11610842425688749200.tmp
+26/01/12 17:59:52 INFO Utils: /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/fetchFileTemp11610842425688749200.tmp has been previously copied to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_bson-record-codec-4.8.2.jar
+26/01/12 17:59:53 INFO Executor: Adding file:/tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_bson-record-codec-4.8.2.jar to class loader default
+26/01/12 17:59:53 INFO Executor: Fetching spark://22a4ef9e2b62:45699/jars/org.mongodb_mongodb-driver-sync-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:53 INFO Utils: Fetching spark://22a4ef9e2b62:45699/jars/org.mongodb_mongodb-driver-sync-4.8.2.jar to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/fetchFileTemp1545946902533993244.tmp
+26/01/12 17:59:53 INFO Utils: /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/fetchFileTemp1545946902533993244.tmp has been previously copied to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_mongodb-driver-sync-4.8.2.jar
+26/01/12 17:59:53 INFO Executor: Adding file:/tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_mongodb-driver-sync-4.8.2.jar to class loader default
+26/01/12 17:59:53 INFO Executor: Fetching spark://22a4ef9e2b62:45699/jars/org.mongodb_mongodb-driver-core-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:53 INFO Utils: Fetching spark://22a4ef9e2b62:45699/jars/org.mongodb_mongodb-driver-core-4.8.2.jar to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/fetchFileTemp7932979714146853196.tmp
+26/01/12 17:59:53 INFO Utils: /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/fetchFileTemp7932979714146853196.tmp has been previously copied to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_mongodb-driver-core-4.8.2.jar
+26/01/12 17:59:53 INFO Executor: Adding file:/tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_mongodb-driver-core-4.8.2.jar to class loader default
+26/01/12 17:59:53 INFO Executor: Fetching spark://22a4ef9e2b62:45699/jars/org.mongodb.spark_mongo-spark-connector_2.12-10.3.0.jar with timestamp 1768240791221
+26/01/12 17:59:53 INFO Utils: Fetching spark://22a4ef9e2b62:45699/jars/org.mongodb.spark_mongo-spark-connector_2.12-10.3.0.jar to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/fetchFileTemp14539324739511887011.tmp
+26/01/12 17:59:53 INFO Utils: /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/fetchFileTemp14539324739511887011.tmp has been previously copied to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb.spark_mongo-spark-connector_2.12-10.3.0.jar
+26/01/12 17:59:53 INFO Executor: Adding file:/tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb.spark_mongo-spark-connector_2.12-10.3.0.jar to class loader default
+26/01/12 17:59:53 INFO Executor: Fetching spark://22a4ef9e2b62:45699/jars/org.mongodb_bson-4.8.2.jar with timestamp 1768240791221
+26/01/12 17:59:53 INFO Utils: Fetching spark://22a4ef9e2b62:45699/jars/org.mongodb_bson-4.8.2.jar to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/fetchFileTemp6395099133751148805.tmp
+26/01/12 17:59:53 INFO Utils: /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/fetchFileTemp6395099133751148805.tmp has been previously copied to /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_bson-4.8.2.jar
+26/01/12 17:59:53 INFO Executor: Adding file:/tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/userFiles-433ceac2-0a0e-4ad2-b47b-d2064da5096f/org.mongodb_bson-4.8.2.jar to class loader default
+26/01/12 17:59:53 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 40379.
+26/01/12 17:59:53 INFO NettyBlockTransferService: Server created on 22a4ef9e2b62:40379
+26/01/12 17:59:53 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/01/12 17:59:53 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 22a4ef9e2b62, 40379, None)
+26/01/12 17:59:53 INFO BlockManagerMasterEndpoint: Registering block manager 22a4ef9e2b62:40379 with 434.4 MiB RAM, BlockManagerId(driver, 22a4ef9e2b62, 40379, None)
+26/01/12 17:59:53 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 22a4ef9e2b62, 40379, None)
+26/01/12 17:59:53 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 22a4ef9e2b62, 40379, None)
+======================================================================
+SMART AGRICULTURE - SPARK BATCH PROCESSING PIPELINE
+======================================================================
+
+[STEP 1] Reading raw sensor data from data lake...
+26/01/12 17:59:53 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+26/01/12 17:59:53 INFO SharedState: Warehouse path is 'file:/opt/spark/work-dir/spark-warehouse'.
+26/01/12 17:59:55 INFO InMemoryFileIndex: It took 143 ms to list leaf files for 6 paths.
+26/01/12 17:59:55 INFO InMemoryFileIndex: It took 78 ms to list leaf files for 6 paths.
+26/01/12 17:59:58 INFO FileSourceStrategy: Pushed Filters: 
+26/01/12 17:59:58 INFO FileSourceStrategy: Post-Scan Filters: 
+26/01/12 17:59:59 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 202.3 KiB, free 434.2 MiB)
+26/01/12 17:59:59 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 35.0 KiB, free 434.2 MiB)
+26/01/12 17:59:59 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 22a4ef9e2b62:40379 (size: 35.0 KiB, free: 434.4 MiB)
+26/01/12 17:59:59 INFO SparkContext: Created broadcast 0 from json at <unknown>:0
+26/01/12 17:59:59 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/01/12 17:59:59 INFO SparkContext: Starting job: json at <unknown>:0
+26/01/12 17:59:59 INFO DAGScheduler: Got job 0 (json at <unknown>:0) with 6 output partitions
+26/01/12 17:59:59 INFO DAGScheduler: Final stage: ResultStage 0 (json at <unknown>:0)
+26/01/12 17:59:59 INFO DAGScheduler: Parents of final stage: List()
+26/01/12 17:59:59 INFO DAGScheduler: Missing parents: List()
+26/01/12 17:59:59 INFO DAGScheduler: Submitting ResultStage 0 (MapPartitionsRDD[3] at json at <unknown>:0), which has no missing parents
+26/01/12 17:59:59 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 18.1 KiB, free 434.2 MiB)
+26/01/12 17:59:59 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 7.9 KiB, free 434.1 MiB)
+26/01/12 17:59:59 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 22a4ef9e2b62:40379 (size: 7.9 KiB, free: 434.4 MiB)
+26/01/12 17:59:59 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1580
+26/01/12 18:00:00 INFO DAGScheduler: Submitting 6 missing tasks from ResultStage 0 (MapPartitionsRDD[3] at json at <unknown>:0) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5))
+26/01/12 18:00:00 INFO TaskSchedulerImpl: Adding task set 0.0 with 6 tasks resource profile 0
+26/01/12 18:00:00 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (22a4ef9e2b62, executor driver, partition 0, PROCESS_LOCAL, 9210 bytes) 
+26/01/12 18:00:00 INFO TaskSetManager: Starting task 1.0 in stage 0.0 (TID 1) (22a4ef9e2b62, executor driver, partition 1, PROCESS_LOCAL, 9210 bytes) 
+26/01/12 18:00:00 INFO TaskSetManager: Starting task 2.0 in stage 0.0 (TID 2) (22a4ef9e2b62, executor driver, partition 2, PROCESS_LOCAL, 9210 bytes) 
+26/01/12 18:00:00 INFO TaskSetManager: Starting task 3.0 in stage 0.0 (TID 3) (22a4ef9e2b62, executor driver, partition 3, PROCESS_LOCAL, 9210 bytes) 
+26/01/12 18:00:00 INFO TaskSetManager: Starting task 4.0 in stage 0.0 (TID 4) (22a4ef9e2b62, executor driver, partition 4, PROCESS_LOCAL, 9210 bytes) 
+26/01/12 18:00:00 INFO TaskSetManager: Starting task 5.0 in stage 0.0 (TID 5) (22a4ef9e2b62, executor driver, partition 5, PROCESS_LOCAL, 9210 bytes) 
+26/01/12 18:00:00 INFO Executor: Running task 4.0 in stage 0.0 (TID 4)
+26/01/12 18:00:00 INFO Executor: Running task 5.0 in stage 0.0 (TID 5)
+26/01/12 18:00:00 INFO Executor: Running task 3.0 in stage 0.0 (TID 3)
+26/01/12 18:00:00 INFO Executor: Running task 2.0 in stage 0.0 (TID 2)
+26/01/12 18:00:00 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+26/01/12 18:00:00 INFO Executor: Running task 1.0 in stage 0.0 (TID 1)
+26/01/12 18:00:00 INFO FileScanRDD: Reading File path: file:///opt/spark/data_lake/raw/sensor_batch_20260112_05.json, range: 0-50194, partition values: [empty row]
+26/01/12 18:00:00 INFO FileScanRDD: Reading File path: file:///opt/spark/data_lake/raw/sensor_batch_20260112_11.json, range: 0-50233, partition values: [empty row]
+26/01/12 18:00:00 INFO FileScanRDD: Reading File path: file:///opt/spark/data_lake/raw/sensor_batch_20260112_12.json, range: 0-50224, partition values: [empty row]
+26/01/12 18:00:00 INFO FileScanRDD: Reading File path: file:///opt/spark/data_lake/raw/sensor_batch_20260112_17.json, range: 0-50210, partition values: [empty row]
+26/01/12 18:00:00 INFO FileScanRDD: Reading File path: file:///opt/spark/data_lake/raw/sensor_batch_20260112_06.json, range: 0-50224, partition values: [empty row]
+26/01/12 18:00:00 INFO FileScanRDD: Reading File path: file:///opt/spark/data_lake/raw/sensor_batch_20260112_18.json, range: 0-50146, partition values: [empty row]
+26/01/12 18:00:00 INFO CodeGenerator: Code generated in 263.945516 ms
+26/01/12 18:00:01 INFO Executor: Finished task 2.0 in stage 0.0 (TID 2). 2007 bytes result sent to driver
+26/01/12 18:00:01 INFO Executor: Finished task 5.0 in stage 0.0 (TID 5). 2007 bytes result sent to driver
+26/01/12 18:00:01 INFO Executor: Finished task 3.0 in stage 0.0 (TID 3). 2007 bytes result sent to driver
+26/01/12 18:00:01 INFO Executor: Finished task 4.0 in stage 0.0 (TID 4). 2007 bytes result sent to driver
+26/01/12 18:00:01 INFO Executor: Finished task 1.0 in stage 0.0 (TID 1). 2007 bytes result sent to driver
+26/01/12 18:00:01 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 2007 bytes result sent to driver
+26/01/12 18:00:01 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 1202 ms on 22a4ef9e2b62 (executor driver) (1/6)
+26/01/12 18:00:01 INFO TaskSetManager: Finished task 1.0 in stage 0.0 (TID 1) in 1177 ms on 22a4ef9e2b62 (executor driver) (2/6)
+26/01/12 18:00:01 INFO TaskSetManager: Finished task 3.0 in stage 0.0 (TID 3) in 1175 ms on 22a4ef9e2b62 (executor driver) (3/6)
+26/01/12 18:00:01 INFO TaskSetManager: Finished task 5.0 in stage 0.0 (TID 5) in 1172 ms on 22a4ef9e2b62 (executor driver) (4/6)
+26/01/12 18:00:01 INFO TaskSetManager: Finished task 4.0 in stage 0.0 (TID 4) in 1176 ms on 22a4ef9e2b62 (executor driver) (5/6)
+26/01/12 18:00:01 INFO TaskSetManager: Finished task 2.0 in stage 0.0 (TID 2) in 1183 ms on 22a4ef9e2b62 (executor driver) (6/6)
+26/01/12 18:00:01 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool 
+26/01/12 18:00:01 INFO DAGScheduler: ResultStage 0 (json at <unknown>:0) finished in 1.446 s
+26/01/12 18:00:01 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+26/01/12 18:00:01 INFO TaskSchedulerImpl: Killing all running tasks in stage 0: Stage finished
+26/01/12 18:00:01 INFO DAGScheduler: Job 0 finished: json at <unknown>:0, took 1.517734 s
+26/01/12 18:00:01 INFO FileSourceStrategy: Pushed Filters: 
+26/01/12 18:00:01 INFO FileSourceStrategy: Post-Scan Filters: 
+26/01/12 18:00:01 INFO CodeGenerator: Code generated in 40.69826 ms
+26/01/12 18:00:01 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 202.2 KiB, free 433.9 MiB)
+26/01/12 18:00:01 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 35.0 KiB, free 433.9 MiB)
+26/01/12 18:00:01 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on 22a4ef9e2b62:40379 (size: 35.0 KiB, free: 434.3 MiB)
+26/01/12 18:00:01 INFO SparkContext: Created broadcast 2 from count at <unknown>:0
+26/01/12 18:00:01 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/01/12 18:00:02 INFO BlockManagerInfo: Removed broadcast_0_piece0 on 22a4ef9e2b62:40379 in memory (size: 35.0 KiB, free: 434.4 MiB)
+26/01/12 18:00:02 INFO BlockManagerInfo: Removed broadcast_1_piece0 on 22a4ef9e2b62:40379 in memory (size: 7.9 KiB, free: 434.4 MiB)
+26/01/12 18:00:02 INFO DAGScheduler: Registering RDD 7 (count at <unknown>:0) as input to shuffle 0
+26/01/12 18:00:02 INFO DAGScheduler: Got map stage job 1 (count at <unknown>:0) with 6 output partitions
+26/01/12 18:00:02 INFO DAGScheduler: Final stage: ShuffleMapStage 1 (count at <unknown>:0)
+26/01/12 18:00:02 INFO DAGScheduler: Parents of final stage: List()
+26/01/12 18:00:02 INFO DAGScheduler: Missing parents: List()
+26/01/12 18:00:02 INFO DAGScheduler: Submitting ShuffleMapStage 1 (MapPartitionsRDD[7] at count at <unknown>:0), which has no missing parents
+26/01/12 18:00:02 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 17.0 KiB, free 434.2 MiB)
+26/01/12 18:00:02 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 8.3 KiB, free 434.1 MiB)
+26/01/12 18:00:02 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on 22a4ef9e2b62:40379 (size: 8.3 KiB, free: 434.4 MiB)
+26/01/12 18:00:02 INFO SparkContext: Created broadcast 3 from broadcast at DAGScheduler.scala:1580
+26/01/12 18:00:02 INFO DAGScheduler: Submitting 6 missing tasks from ShuffleMapStage 1 (MapPartitionsRDD[7] at count at <unknown>:0) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5))
+26/01/12 18:00:02 INFO TaskSchedulerImpl: Adding task set 1.0 with 6 tasks resource profile 0
+26/01/12 18:00:02 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 6) (22a4ef9e2b62, executor driver, partition 0, PROCESS_LOCAL, 9199 bytes) 
+26/01/12 18:00:02 INFO TaskSetManager: Starting task 1.0 in stage 1.0 (TID 7) (22a4ef9e2b62, executor driver, partition 1, PROCESS_LOCAL, 9199 bytes) 
+26/01/12 18:00:02 INFO TaskSetManager: Starting task 2.0 in stage 1.0 (TID 8) (22a4ef9e2b62, executor driver, partition 2, PROCESS_LOCAL, 9199 bytes) 
+26/01/12 18:00:02 INFO TaskSetManager: Starting task 3.0 in stage 1.0 (TID 9) (22a4ef9e2b62, executor driver, partition 3, PROCESS_LOCAL, 9199 bytes) 
+26/01/12 18:00:02 INFO TaskSetManager: Starting task 4.0 in stage 1.0 (TID 10) (22a4ef9e2b62, executor driver, partition 4, PROCESS_LOCAL, 9199 bytes) 
+26/01/12 18:00:02 INFO TaskSetManager: Starting task 5.0 in stage 1.0 (TID 11) (22a4ef9e2b62, executor driver, partition 5, PROCESS_LOCAL, 9199 bytes) 
+26/01/12 18:00:02 INFO Executor: Running task 0.0 in stage 1.0 (TID 6)
+26/01/12 18:00:02 INFO Executor: Running task 5.0 in stage 1.0 (TID 11)
+26/01/12 18:00:02 INFO Executor: Running task 3.0 in stage 1.0 (TID 9)
+26/01/12 18:00:02 INFO Executor: Running task 4.0 in stage 1.0 (TID 10)
+26/01/12 18:00:02 INFO Executor: Running task 2.0 in stage 1.0 (TID 8)
+26/01/12 18:00:02 INFO Executor: Running task 1.0 in stage 1.0 (TID 7)
+26/01/12 18:00:02 INFO CodeGenerator: Code generated in 24.145675 ms
+26/01/12 18:00:02 INFO FileScanRDD: Reading File path: file:///opt/spark/data_lake/raw/sensor_batch_20260112_12.json, range: 0-50224, partition values: [empty row]
+26/01/12 18:00:02 INFO FileScanRDD: Reading File path: file:///opt/spark/data_lake/raw/sensor_batch_20260112_11.json, range: 0-50233, partition values: [empty row]
+26/01/12 18:00:02 INFO FileScanRDD: Reading File path: file:///opt/spark/data_lake/raw/sensor_batch_20260112_06.json, range: 0-50224, partition values: [empty row]
+26/01/12 18:00:02 INFO FileScanRDD: Reading File path: file:///opt/spark/data_lake/raw/sensor_batch_20260112_17.json, range: 0-50210, partition values: [empty row]
+26/01/12 18:00:02 INFO FileScanRDD: Reading File path: file:///opt/spark/data_lake/raw/sensor_batch_20260112_18.json, range: 0-50146, partition values: [empty row]
+26/01/12 18:00:02 INFO FileScanRDD: Reading File path: file:///opt/spark/data_lake/raw/sensor_batch_20260112_05.json, range: 0-50194, partition values: [empty row]
+26/01/12 18:00:02 INFO CodeGenerator: Code generated in 15.488127 ms
+26/01/12 18:00:02 INFO Executor: Finished task 1.0 in stage 1.0 (TID 7). 2014 bytes result sent to driver
+26/01/12 18:00:02 INFO Executor: Finished task 2.0 in stage 1.0 (TID 8). 2014 bytes result sent to driver
+26/01/12 18:00:02 INFO Executor: Finished task 5.0 in stage 1.0 (TID 11). 2014 bytes result sent to driver
+26/01/12 18:00:02 INFO Executor: Finished task 3.0 in stage 1.0 (TID 9). 2014 bytes result sent to driver
+26/01/12 18:00:02 INFO Executor: Finished task 4.0 in stage 1.0 (TID 10). 2014 bytes result sent to driver
+26/01/12 18:00:02 INFO Executor: Finished task 0.0 in stage 1.0 (TID 6). 2014 bytes result sent to driver
+26/01/12 18:00:02 INFO TaskSetManager: Finished task 1.0 in stage 1.0 (TID 7) in 445 ms on 22a4ef9e2b62 (executor driver) (1/6)
+26/01/12 18:00:02 INFO TaskSetManager: Finished task 5.0 in stage 1.0 (TID 11) in 438 ms on 22a4ef9e2b62 (executor driver) (2/6)
+26/01/12 18:00:02 INFO TaskSetManager: Finished task 3.0 in stage 1.0 (TID 9) in 443 ms on 22a4ef9e2b62 (executor driver) (3/6)
+26/01/12 18:00:02 INFO TaskSetManager: Finished task 2.0 in stage 1.0 (TID 8) in 447 ms on 22a4ef9e2b62 (executor driver) (4/6)
+26/01/12 18:00:02 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 6) in 457 ms on 22a4ef9e2b62 (executor driver) (5/6)
+26/01/12 18:00:02 INFO TaskSetManager: Finished task 4.0 in stage 1.0 (TID 10) in 446 ms on 22a4ef9e2b62 (executor driver) (6/6)
+26/01/12 18:00:02 INFO TaskSchedulerImpl: Removed TaskSet 1.0, whose tasks have all completed, from pool 
+26/01/12 18:00:02 INFO DAGScheduler: ShuffleMapStage 1 (count at <unknown>:0) finished in 0.526 s
+26/01/12 18:00:02 INFO DAGScheduler: looking for newly runnable stages
+26/01/12 18:00:02 INFO DAGScheduler: running: Set()
+26/01/12 18:00:02 INFO DAGScheduler: waiting: Set()
+26/01/12 18:00:02 INFO DAGScheduler: failed: Set()
+26/01/12 18:00:02 INFO CodeGenerator: Code generated in 25.402364 ms
+26/01/12 18:00:02 INFO SparkContext: Starting job: count at <unknown>:0
+26/01/12 18:00:02 INFO DAGScheduler: Got job 2 (count at <unknown>:0) with 1 output partitions
+26/01/12 18:00:02 INFO DAGScheduler: Final stage: ResultStage 3 (count at <unknown>:0)
+26/01/12 18:00:02 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 2)
+26/01/12 18:00:02 INFO DAGScheduler: Missing parents: List()
+26/01/12 18:00:02 INFO DAGScheduler: Submitting ResultStage 3 (MapPartitionsRDD[10] at count at <unknown>:0), which has no missing parents
+26/01/12 18:00:02 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 12.5 KiB, free 434.1 MiB)
+26/01/12 18:00:02 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 5.9 KiB, free 434.1 MiB)
+26/01/12 18:00:02 INFO BlockManagerInfo: Removed broadcast_3_piece0 on 22a4ef9e2b62:40379 in memory (size: 8.3 KiB, free: 434.4 MiB)
+26/01/12 18:00:02 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on 22a4ef9e2b62:40379 (size: 5.9 KiB, free: 434.4 MiB)
+26/01/12 18:00:02 INFO SparkContext: Created broadcast 4 from broadcast at DAGScheduler.scala:1580
+26/01/12 18:00:02 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 3 (MapPartitionsRDD[10] at count at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/01/12 18:00:02 INFO TaskSchedulerImpl: Adding task set 3.0 with 1 tasks resource profile 0
+26/01/12 18:00:02 INFO TaskSetManager: Starting task 0.0 in stage 3.0 (TID 12) (22a4ef9e2b62, executor driver, partition 0, NODE_LOCAL, 8586 bytes) 
+26/01/12 18:00:02 INFO Executor: Running task 0.0 in stage 3.0 (TID 12)
+26/01/12 18:00:02 INFO ShuffleBlockFetcherIterator: Getting 6 (360.0 B) non-empty blocks including 6 (360.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/01/12 18:00:02 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 24 ms
+26/01/12 18:00:02 INFO CodeGenerator: Code generated in 19.68304 ms
+26/01/12 18:00:03 INFO Executor: Finished task 0.0 in stage 3.0 (TID 12). 4038 bytes result sent to driver
+26/01/12 18:00:03 INFO TaskSetManager: Finished task 0.0 in stage 3.0 (TID 12) in 172 ms on 22a4ef9e2b62 (executor driver) (1/1)
+26/01/12 18:00:03 INFO TaskSchedulerImpl: Removed TaskSet 3.0, whose tasks have all completed, from pool 
+26/01/12 18:00:03 INFO DAGScheduler: ResultStage 3 (count at <unknown>:0) finished in 0.228 s
+26/01/12 18:00:03 INFO DAGScheduler: Job 2 is finished. Cancelling potential speculative or zombie tasks for this job
+26/01/12 18:00:03 INFO TaskSchedulerImpl: Killing all running tasks in stage 3: Stage finished
+26/01/12 18:00:03 INFO DAGScheduler: Job 2 finished: count at <unknown>:0, took 0.253485 s
+✓ Loaded 13212 sensor readings
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ERROR OCCURRED
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Error: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column or function parameter with name `sensor_id` cannot be resolved. Did you mean one of the following? [`_corrupt_record`].;
+'Project ['sensor_id, 'gateway_id, 'timestamp, 'plant_type, 'field, 'measurements.soil_moisture AS soil_moisture#16, 'measurements.temperature AS temperature#17, 'measurements.humidity AS humidity#18, 'measurements.ph_level AS ph_level#19, 'measurements.light_intensity AS light_intensity#20, 'disease_info.detected AS disease_detected#21, 'disease_info.confidence AS disease_confidence#22]
++- Relation [_corrupt_record#8] json
+
+Traceback (most recent call last):
+  File "/opt/spark/scripts/pipeline.py", line 36, in <module>
+    df = df_raw.select(
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/sql/dataframe.py", line 3223, in select
+    jdf = self._jdf.select(self._jcols(*cols))
+  File "/opt/spark/python/lib/py4j-0.10.9.7-src.zip/py4j/java_gateway.py", line 1322, in __call__
+    return_value = get_return_value(
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/errors/exceptions/captured.py", line 185, in deco
+    raise converted from None
+pyspark.errors.exceptions.captured.AnalysisException: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column or function parameter with name `sensor_id` cannot be resolved. Did you mean one of the following? [`_corrupt_record`].;
+'Project ['sensor_id, 'gateway_id, 'timestamp, 'plant_type, 'field, 'measurements.soil_moisture AS soil_moisture#16, 'measurements.temperature AS temperature#17, 'measurements.humidity AS humidity#18, 'measurements.ph_level AS ph_level#19, 'measurements.light_intensity AS light_intensity#20, 'disease_info.detected AS disease_detected#21, 'disease_info.confidence AS disease_confidence#22]
++- Relation [_corrupt_record#8] json
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+26/01/12 18:00:03 INFO SparkContext: SparkContext is stopping with exitCode 0.
+26/01/12 18:00:03 INFO SparkUI: Stopped Spark web UI at http://22a4ef9e2b62:4040
+26/01/12 18:00:03 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/01/12 18:00:03 INFO MemoryStore: MemoryStore cleared
+26/01/12 18:00:03 INFO BlockManager: BlockManager stopped
+26/01/12 18:00:03 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/01/12 18:00:03 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/01/12 18:00:03 INFO SparkContext: Successfully stopped SparkContext
+
+✓ Spark session closed
+26/01/12 18:00:04 INFO ShutdownHookManager: Shutdown hook called
+26/01/12 18:00:04 INFO ShutdownHookManager: Deleting directory /tmp/spark-aeeabc03-33e7-43ca-9d52-ce7ac6885397
+26/01/12 18:00:04 INFO ShutdownHookManager: Deleting directory /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb
+26/01/12 18:00:04 INFO ShutdownHookManager: Deleting directory /tmp/spark-c21f4beb-d364-48d7-9074-865bd06dcdcb/pyspark-b903b791-6428-4b5c-9da7-dc2f5516de2d

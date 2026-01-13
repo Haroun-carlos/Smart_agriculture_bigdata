@@ -1,0 +1,439 @@
+sensor_id,gateway_id,plant_type,field,soil_moisture,temperature,ph_level,anomaly_type,severity
+SN-156,GW-003,Potato,Field-C,21.17,26.6,6.46,Low Soil Moisture,Warning
+SN-717,GW-001,Potato,Field-A,68.95,35.53,6.38,Heat Stress,Warning
+SN-872,GW-001,Grape,Field-A,15.39,31.93,7.12,Low Soil Moisture,Warning
+SN-538,GW-003,Tomato,Field-C,28.59,36.28,5.93,Heat Stress,Warning
+SN-922,GW-003,Grape,Field-C,18.97,28.63,7.48,Low Soil Moisture,Warning
+SN-683,GW-002,Corn,Field-B,11.29,21.54,5.61,Low Soil Moisture,Critical
+SN-362,GW-002,Grape,Field-B,33.59,35.3,6.47,Heat Stress,Warning
+SN-848,GW-002,Corn,Field-B,23.87,30.44,7.68,Low Soil Moisture,Warning
+SN-769,GW-003,Tomato,Field-C,23.16,18.51,7.48,Low Soil Moisture,Warning
+SN-588,GW-002,Potato,Field-B,23.15,17.22,7.25,Low Soil Moisture,Warning
+SN-200,GW-001,Potato,Field-A,24.73,18.88,6.61,Low Soil Moisture,Warning
+SN-507,GW-001,Corn,Field-A,20.86,27.03,7.78,Low Soil Moisture,Warning
+SN-524,GW-002,Potato,Field-B,12.21,23.36,7.65,Low Soil Moisture,Critical
+SN-185,GW-002,Grape,Field-B,16.21,16.3,7.49,Low Soil Moisture,Warning
+SN-406,GW-002,Tomato,Field-B,18.62,35.08,7.24,Low Soil Moisture,Warning
+SN-173,GW-003,Potato,Field-C,29.73,36.89,5.7,Heat Stress,Warning
+SN-682,GW-001,Grape,Field-A,18.83,24.63,6.45,Low Soil Moisture,Warning
+SN-994,GW-001,Tomato,Field-A,24.93,20.44,6.53,Low Soil Moisture,Warning
+SN-892,GW-002,Potato,Field-B,17.93,20.55,5.66,Low Soil Moisture,Warning
+SN-402,GW-001,Grape,Field-A,11.51,31.83,6.42,Low Soil Moisture,Critical
+SN-886,GW-001,Grape,Field-A,12.25,29.82,6.45,Low Soil Moisture,Critical
+SN-361,GW-003,Grape,Field-C,54.54,35.91,7.06,Heat Stress,Warning
+SN-309,GW-003,Grape,Field-C,11.36,31.85,6.29,Low Soil Moisture,Critical
+SN-963,GW-003,Tomato,Field-C,64.84,35.39,6.34,Heat Stress,Warning
+SN-946,GW-003,Corn,Field-C,29.59,35.14,7.07,Heat Stress,Warning
+SN-646,GW-002,Tomato,Field-B,22.82,26.59,5.76,Low Soil Moisture,Warning
+SN-221,GW-001,Tomato,Field-A,26.98,37.29,7.71,Heat Stress,Warning
+SN-747,GW-003,Tomato,Field-C,11.02,23.41,7.69,Low Soil Moisture,Critical
+SN-835,GW-001,Tomato,Field-A,44.85,36.48,6.14,Heat Stress,Warning
+SN-488,GW-001,Grape,Field-A,68.66,36.18,5.76,Heat Stress,Warning
+SN-308,GW-001,Tomato,Field-A,10.44,20.84,5.76,Low Soil Moisture,Critical
+SN-577,GW-001,Potato,Field-A,16.85,20.78,6.27,Low Soil Moisture,Warning
+SN-123,GW-003,Corn,Field-C,21.85,25.31,6.94,Low Soil Moisture,Warning
+SN-915,GW-002,Grape,Field-B,19.03,37.5,7.34,Low Soil Moisture,Warning
+SN-348,GW-001,Grape,Field-A,13.03,30.11,7.41,Low Soil Moisture,Critical
+SN-677,GW-002,Grape,Field-B,13.11,21.14,6.46,Low Soil Moisture,Critical
+SN-326,GW-002,Tomato,Field-B,17.83,17.92,5.98,Low Soil Moisture,Warning
+SN-307,GW-002,Potato,Field-B,19.31,26.91,6.54,Low Soil Moisture,Warning
+SN-742,GW-001,Potato,Field-A,14.81,37.81,6.3,Low Soil Moisture,Critical
+SN-855,GW-002,Corn,Field-B,10.7,29.34,7.56,Low Soil Moisture,Critical
+SN-524,GW-003,Corn,Field-C,10.43,21.42,7.66,Low Soil Moisture,Critical
+SN-656,GW-002,Corn,Field-B,15.95,27.42,5.85,Low Soil Moisture,Warning
+SN-396,GW-001,Tomato,Field-A,67.38,36.19,6.57,Heat Stress,Warning
+SN-264,GW-001,Potato,Field-A,24.05,26.6,6.8,Low Soil Moisture,Warning
+SN-368,GW-001,Grape,Field-A,20.46,36.9,6.22,Low Soil Moisture,Warning
+SN-808,GW-002,Tomato,Field-B,20.66,29.17,6.14,Low Soil Moisture,Warning
+SN-705,GW-003,Grape,Field-C,16.84,15.7,6.09,Low Soil Moisture,Warning
+SN-107,GW-002,Grape,Field-B,15.29,28.93,6.77,Low Soil Moisture,Warning
+SN-707,GW-001,Potato,Field-A,12.16,19.05,6.58,Low Soil Moisture,Critical
+SN-796,GW-001,Grape,Field-A,23.75,30.35,6.21,Low Soil Moisture,Warning
+SN-978,GW-002,Corn,Field-B,13.97,25.79,5.97,Low Soil Moisture,Critical
+SN-963,GW-002,Grape,Field-B,20.34,16.27,7.44,Low Soil Moisture,Warning
+SN-213,GW-003,Grape,Field-C,10.01,26.45,6.31,Low Soil Moisture,Critical
+SN-926,GW-002,Tomato,Field-B,41.04,36.64,7.76,Heat Stress,Warning
+SN-514,GW-002,Tomato,Field-B,12.44,28.81,6.26,Low Soil Moisture,Critical
+SN-274,GW-003,Corn,Field-C,10.24,28.4,7.73,Low Soil Moisture,Critical
+SN-677,GW-001,Corn,Field-A,14.69,32.13,6.33,Low Soil Moisture,Critical
+SN-770,GW-001,Grape,Field-A,12.89,20.91,6.78,Low Soil Moisture,Critical
+SN-874,GW-001,Tomato,Field-A,53.98,35.53,5.72,Heat Stress,Warning
+SN-410,GW-001,Corn,Field-A,13.07,32.33,7.23,Low Soil Moisture,Critical
+SN-830,GW-002,Grape,Field-B,15.94,20.54,6.48,Low Soil Moisture,Warning
+SN-937,GW-001,Tomato,Field-A,24.52,19.37,6.01,Low Soil Moisture,Warning
+SN-543,GW-003,Corn,Field-C,21.95,17.39,6.44,Low Soil Moisture,Warning
+SN-315,GW-002,Potato,Field-B,29.61,36.61,6.69,Heat Stress,Warning
+SN-697,GW-002,Tomato,Field-B,16.93,37.26,7.04,Low Soil Moisture,Warning
+SN-658,GW-003,Corn,Field-C,40.62,35.22,7.46,Heat Stress,Warning
+SN-115,GW-001,Grape,Field-A,18.59,36.58,7.4,Low Soil Moisture,Warning
+SN-304,GW-002,Potato,Field-B,16.02,19.43,5.97,Low Soil Moisture,Warning
+SN-458,GW-003,Tomato,Field-C,23.86,19.79,6.97,Low Soil Moisture,Warning
+SN-236,GW-001,Corn,Field-A,51.0,36.71,5.83,Heat Stress,Warning
+SN-964,GW-003,Grape,Field-C,11.27,35.53,6.15,Low Soil Moisture,Critical
+SN-383,GW-003,Tomato,Field-C,12.25,22.87,5.59,Low Soil Moisture,Critical
+SN-762,GW-002,Grape,Field-B,15.63,34.6,6.08,Low Soil Moisture,Warning
+SN-247,GW-002,Corn,Field-B,16.92,15.08,6.66,Low Soil Moisture,Warning
+SN-260,GW-002,Potato,Field-B,15.66,19.17,7.5,Low Soil Moisture,Warning
+SN-317,GW-002,Corn,Field-B,29.07,37.88,6.6,Heat Stress,Warning
+SN-357,GW-001,Tomato,Field-A,23.18,22.41,7.4,Low Soil Moisture,Warning
+SN-465,GW-002,Grape,Field-B,13.79,23.88,6.28,Low Soil Moisture,Critical
+SN-718,GW-002,Tomato,Field-B,22.88,15.93,5.67,Low Soil Moisture,Warning
+SN-886,GW-002,Tomato,Field-B,20.88,19.94,7.6,Low Soil Moisture,Warning
+SN-310,GW-003,Tomato,Field-C,50.52,36.61,5.5,Heat Stress,Warning
+SN-899,GW-002,Corn,Field-B,18.71,30.68,6.78,Low Soil Moisture,Warning
+SN-772,GW-002,Corn,Field-B,21.87,37.59,5.52,Low Soil Moisture,Warning
+SN-134,GW-002,Grape,Field-B,13.33,31.17,6.39,Low Soil Moisture,Critical
+SN-312,GW-001,Tomato,Field-A,13.52,34.99,6.54,Low Soil Moisture,Critical
+SN-665,GW-001,Grape,Field-A,22.81,35.94,6.18,Low Soil Moisture,Warning
+SN-114,GW-002,Tomato,Field-B,16.45,23.47,7.64,Low Soil Moisture,Warning
+SN-642,GW-001,Potato,Field-A,15.08,24.17,6.41,Low Soil Moisture,Warning
+SN-502,GW-002,Potato,Field-B,13.81,24.29,5.66,Low Soil Moisture,Critical
+SN-122,GW-003,Corn,Field-C,57.21,37.89,5.82,Heat Stress,Warning
+SN-819,GW-002,Corn,Field-B,60.89,35.86,6.13,Heat Stress,Warning
+SN-362,GW-003,Grape,Field-C,22.02,25.17,6.11,Low Soil Moisture,Warning
+SN-792,GW-002,Grape,Field-B,20.52,18.43,6.7,Low Soil Moisture,Warning
+SN-675,GW-003,Potato,Field-C,14.77,25.52,6.46,Low Soil Moisture,Critical
+SN-510,GW-003,Grape,Field-C,16.73,18.76,6.47,Low Soil Moisture,Warning
+SN-791,GW-002,Corn,Field-B,43.61,35.07,6.79,Heat Stress,Warning
+SN-998,GW-003,Tomato,Field-C,18.98,36.93,6.36,Low Soil Moisture,Warning
+SN-479,GW-002,Corn,Field-B,22.47,26.61,5.61,Low Soil Moisture,Warning
+SN-437,GW-002,Tomato,Field-B,62.72,36.26,7.4,Heat Stress,Warning
+SN-958,GW-001,Tomato,Field-A,13.0,15.06,7.32,Low Soil Moisture,Critical
+SN-827,GW-002,Corn,Field-B,22.5,25.09,5.7,Low Soil Moisture,Warning
+SN-645,GW-001,Potato,Field-A,17.39,37.02,6.31,Low Soil Moisture,Warning
+SN-808,GW-003,Tomato,Field-C,16.62,30.27,6.4,Low Soil Moisture,Warning
+SN-751,GW-002,Potato,Field-B,47.2,36.35,6.48,Heat Stress,Warning
+SN-265,GW-003,Grape,Field-C,16.42,17.54,5.71,Low Soil Moisture,Warning
+SN-562,GW-001,Potato,Field-A,24.8,18.96,6.89,Low Soil Moisture,Warning
+SN-460,GW-001,Corn,Field-A,12.79,15.76,7.13,Low Soil Moisture,Critical
+SN-126,GW-003,Tomato,Field-C,26.09,37.93,7.25,Heat Stress,Warning
+SN-622,GW-001,Tomato,Field-A,14.76,25.16,6.14,Low Soil Moisture,Critical
+SN-878,GW-002,Grape,Field-B,16.65,32.04,7.38,Low Soil Moisture,Warning
+SN-266,GW-003,Tomato,Field-C,16.97,21.74,6.92,Low Soil Moisture,Warning
+SN-511,GW-002,Grape,Field-B,10.44,26.89,5.74,Low Soil Moisture,Critical
+SN-103,GW-002,Grape,Field-B,36.34,35.64,5.98,Heat Stress,Warning
+SN-279,GW-001,Tomato,Field-A,63.86,36.54,7.57,Heat Stress,Warning
+SN-255,GW-003,Tomato,Field-C,18.57,33.42,6.0,Low Soil Moisture,Warning
+SN-761,GW-002,Tomato,Field-B,12.75,17.01,6.17,Low Soil Moisture,Critical
+SN-117,GW-001,Grape,Field-A,23.06,35.61,7.18,Low Soil Moisture,Warning
+SN-942,GW-001,Grape,Field-A,37.27,35.06,7.74,Heat Stress,Warning
+SN-548,GW-001,Grape,Field-A,29.61,36.47,5.71,Heat Stress,Warning
+SN-604,GW-003,Potato,Field-C,12.76,37.16,7.16,Low Soil Moisture,Critical
+SN-118,GW-001,Potato,Field-A,55.66,36.26,7.52,Heat Stress,Warning
+SN-649,GW-001,Corn,Field-A,17.83,17.97,7.53,Low Soil Moisture,Warning
+SN-529,GW-001,Corn,Field-A,14.11,16.0,6.02,Low Soil Moisture,Critical
+SN-348,GW-002,Grape,Field-B,25.43,35.49,6.58,Heat Stress,Warning
+SN-336,GW-002,Grape,Field-B,62.35,36.35,5.79,Heat Stress,Warning
+SN-544,GW-002,Corn,Field-B,16.35,29.72,5.75,Low Soil Moisture,Warning
+SN-133,GW-002,Potato,Field-B,18.54,16.73,6.1,Low Soil Moisture,Warning
+SN-117,GW-002,Potato,Field-B,18.89,17.75,7.06,Low Soil Moisture,Warning
+SN-426,GW-003,Tomato,Field-C,35.38,37.4,5.52,Heat Stress,Warning
+SN-985,GW-001,Potato,Field-A,41.39,36.45,6.7,Heat Stress,Warning
+SN-939,GW-001,Corn,Field-A,11.3,17.7,7.05,Low Soil Moisture,Critical
+SN-392,GW-003,Corn,Field-C,10.34,24.31,5.94,Low Soil Moisture,Critical
+SN-165,GW-001,Tomato,Field-A,22.13,36.18,6.57,Low Soil Moisture,Warning
+SN-426,GW-001,Tomato,Field-A,43.49,35.36,6.28,Heat Stress,Warning
+SN-678,GW-003,Grape,Field-C,11.79,35.12,6.55,Low Soil Moisture,Critical
+SN-959,GW-003,Grape,Field-C,22.8,34.37,6.49,Low Soil Moisture,Warning
+SN-962,GW-001,Grape,Field-A,17.91,27.81,6.63,Low Soil Moisture,Warning
+SN-823,GW-003,Potato,Field-C,21.73,29.24,6.68,Low Soil Moisture,Warning
+SN-711,GW-002,Grape,Field-B,39.42,36.75,6.75,Heat Stress,Warning
+SN-994,GW-002,Potato,Field-B,15.62,31.8,6.66,Low Soil Moisture,Warning
+SN-272,GW-001,Corn,Field-A,55.23,35.61,6.63,Heat Stress,Warning
+SN-818,GW-003,Corn,Field-C,47.01,37.55,7.67,Heat Stress,Warning
+SN-760,GW-003,Tomato,Field-C,14.65,15.51,6.73,Low Soil Moisture,Critical
+SN-115,GW-003,Grape,Field-C,67.94,35.01,5.72,Heat Stress,Warning
+SN-864,GW-001,Grape,Field-A,14.53,18.61,6.12,Low Soil Moisture,Critical
+SN-914,GW-001,Grape,Field-A,11.35,17.11,5.95,Low Soil Moisture,Critical
+SN-123,GW-003,Corn,Field-C,13.85,32.08,7.6,Low Soil Moisture,Critical
+SN-795,GW-001,Tomato,Field-A,10.06,37.66,6.7,Low Soil Moisture,Critical
+SN-843,GW-001,Corn,Field-A,29.61,35.75,6.35,Heat Stress,Warning
+SN-707,GW-001,Tomato,Field-A,28.18,36.05,6.11,Heat Stress,Warning
+SN-473,GW-001,Corn,Field-A,47.59,37.48,6.51,Heat Stress,Warning
+SN-733,GW-003,Grape,Field-C,19.97,29.39,6.75,Low Soil Moisture,Warning
+SN-279,GW-002,Potato,Field-B,24.77,16.56,7.65,Low Soil Moisture,Warning
+SN-885,GW-002,Potato,Field-B,23.16,26.28,6.76,Low Soil Moisture,Warning
+SN-517,GW-001,Grape,Field-A,13.46,17.23,7.56,Low Soil Moisture,Critical
+SN-567,GW-002,Tomato,Field-B,16.83,21.72,6.74,Low Soil Moisture,Warning
+SN-151,GW-002,Grape,Field-B,19.79,15.69,7.3,Low Soil Moisture,Warning
+SN-335,GW-002,Tomato,Field-B,21.52,20.78,6.0,Low Soil Moisture,Warning
+SN-813,GW-002,Grape,Field-B,40.86,36.68,6.73,Heat Stress,Warning
+SN-619,GW-001,Potato,Field-A,18.48,28.83,7.47,Low Soil Moisture,Warning
+SN-675,GW-003,Potato,Field-C,13.5,28.22,7.23,Low Soil Moisture,Critical
+SN-491,GW-003,Tomato,Field-C,18.57,15.46,5.97,Low Soil Moisture,Warning
+SN-353,GW-001,Potato,Field-A,15.1,34.58,6.17,Low Soil Moisture,Warning
+SN-296,GW-002,Potato,Field-B,10.65,16.73,5.89,Low Soil Moisture,Critical
+SN-310,GW-002,Potato,Field-B,18.27,16.45,6.26,Low Soil Moisture,Warning
+SN-154,GW-002,Tomato,Field-B,14.35,32.08,5.73,Low Soil Moisture,Critical
+SN-508,GW-001,Potato,Field-A,16.81,34.26,5.91,Low Soil Moisture,Warning
+SN-133,GW-002,Tomato,Field-B,41.98,35.05,5.74,Heat Stress,Warning
+SN-550,GW-002,Corn,Field-B,49.01,37.06,6.31,Heat Stress,Warning
+SN-984,GW-001,Potato,Field-A,13.91,27.72,7.05,Low Soil Moisture,Critical
+SN-921,GW-003,Tomato,Field-C,20.59,30.18,7.42,Low Soil Moisture,Warning
+SN-931,GW-001,Potato,Field-A,20.22,22.26,7.39,Low Soil Moisture,Warning
+SN-842,GW-001,Potato,Field-A,16.24,27.88,6.82,Low Soil Moisture,Warning
+SN-402,GW-003,Potato,Field-C,21.05,23.56,6.36,Low Soil Moisture,Warning
+SN-587,GW-001,Grape,Field-A,10.63,19.47,7.01,Low Soil Moisture,Critical
+SN-580,GW-001,Potato,Field-A,37.53,37.31,6.13,Heat Stress,Warning
+SN-598,GW-002,Tomato,Field-B,22.26,35.1,7.63,Low Soil Moisture,Warning
+SN-875,GW-001,Corn,Field-A,24.14,24.61,7.71,Low Soil Moisture,Warning
+SN-153,GW-002,Potato,Field-B,29.18,36.95,7.74,Heat Stress,Warning
+SN-375,GW-002,Grape,Field-B,24.43,34.03,6.5,Low Soil Moisture,Warning
+SN-860,GW-001,Tomato,Field-A,16.63,36.0,7.66,Low Soil Moisture,Warning
+SN-994,GW-001,Corn,Field-A,66.71,36.88,7.57,Heat Stress,Warning
+SN-958,GW-002,Tomato,Field-B,12.91,17.66,5.68,Low Soil Moisture,Critical
+SN-831,GW-001,Grape,Field-A,67.49,35.58,7.03,Heat Stress,Warning
+SN-746,GW-003,Tomato,Field-C,24.02,26.03,6.23,Low Soil Moisture,Warning
+SN-344,GW-003,Corn,Field-C,24.57,30.99,5.51,Low Soil Moisture,Warning
+SN-568,GW-001,Potato,Field-A,53.4,37.95,6.53,Heat Stress,Warning
+SN-331,GW-002,Tomato,Field-B,10.36,32.04,6.58,Low Soil Moisture,Critical
+SN-858,GW-001,Potato,Field-A,65.04,36.54,7.56,Heat Stress,Warning
+SN-315,GW-001,Tomato,Field-A,52.84,37.35,6.09,Heat Stress,Warning
+SN-730,GW-001,Corn,Field-A,17.89,32.28,6.8,Low Soil Moisture,Warning
+SN-887,GW-003,Grape,Field-C,58.62,36.38,6.88,Heat Stress,Warning
+SN-762,GW-002,Potato,Field-B,10.19,37.04,7.55,Low Soil Moisture,Critical
+SN-667,GW-001,Grape,Field-A,30.6,35.64,6.77,Heat Stress,Warning
+SN-374,GW-002,Grape,Field-B,55.49,36.8,5.83,Heat Stress,Warning
+SN-336,GW-003,Potato,Field-C,12.3,27.65,5.82,Low Soil Moisture,Critical
+SN-648,GW-002,Potato,Field-B,18.16,20.79,5.92,Low Soil Moisture,Warning
+SN-290,GW-001,Corn,Field-A,51.52,37.04,5.7,Heat Stress,Warning
+SN-287,GW-002,Potato,Field-B,33.47,36.58,6.07,Heat Stress,Warning
+SN-368,GW-002,Potato,Field-B,16.43,32.97,5.61,Low Soil Moisture,Warning
+SN-245,GW-003,Tomato,Field-C,10.52,33.31,6.63,Low Soil Moisture,Critical
+SN-774,GW-002,Potato,Field-B,54.11,35.03,7.16,Heat Stress,Warning
+SN-199,GW-003,Corn,Field-C,24.2,20.35,5.99,Low Soil Moisture,Warning
+SN-541,GW-003,Tomato,Field-C,42.3,36.25,5.7,Heat Stress,Warning
+SN-657,GW-002,Potato,Field-B,22.42,25.54,6.7,Low Soil Moisture,Warning
+SN-128,GW-002,Potato,Field-B,10.92,29.84,6.16,Low Soil Moisture,Critical
+SN-360,GW-003,Tomato,Field-C,23.76,18.81,7.36,Low Soil Moisture,Warning
+SN-900,GW-001,Potato,Field-A,16.98,15.18,7.54,Low Soil Moisture,Warning
+SN-114,GW-002,Potato,Field-B,22.59,35.88,6.47,Low Soil Moisture,Warning
+SN-917,GW-002,Tomato,Field-B,19.06,25.07,7.69,Low Soil Moisture,Warning
+SN-403,GW-003,Potato,Field-C,30.4,37.39,7.79,Heat Stress,Warning
+SN-786,GW-003,Tomato,Field-C,10.82,26.03,5.92,Low Soil Moisture,Critical
+SN-139,GW-003,Grape,Field-C,11.25,36.51,7.32,Low Soil Moisture,Critical
+SN-952,GW-002,Tomato,Field-B,24.78,30.43,6.1,Low Soil Moisture,Warning
+SN-513,GW-002,Potato,Field-B,14.94,36.82,6.87,Low Soil Moisture,Critical
+SN-444,GW-002,Tomato,Field-B,54.84,37.71,6.4,Heat Stress,Warning
+SN-604,GW-002,Grape,Field-B,35.68,36.7,7.17,Heat Stress,Warning
+SN-357,GW-001,Corn,Field-A,19.28,35.81,6.74,Low Soil Moisture,Warning
+SN-720,GW-003,Tomato,Field-C,18.41,27.74,7.04,Low Soil Moisture,Warning
+SN-257,GW-002,Corn,Field-B,18.73,17.29,7.63,Low Soil Moisture,Warning
+SN-256,GW-002,Grape,Field-B,66.33,35.29,7.33,Heat Stress,Warning
+SN-989,GW-002,Grape,Field-B,19.4,30.76,5.65,Low Soil Moisture,Warning
+SN-916,GW-001,Corn,Field-A,12.41,26.69,5.59,Low Soil Moisture,Critical
+SN-707,GW-003,Corn,Field-C,15.52,29.83,7.25,Low Soil Moisture,Warning
+SN-667,GW-001,Corn,Field-A,56.54,37.05,5.77,Heat Stress,Warning
+SN-203,GW-002,Tomato,Field-B,69.55,37.61,6.17,Heat Stress,Warning
+SN-398,GW-002,Tomato,Field-B,23.57,27.25,6.3,Low Soil Moisture,Warning
+SN-406,GW-001,Corn,Field-A,18.36,23.58,5.96,Low Soil Moisture,Warning
+SN-515,GW-001,Corn,Field-A,15.98,26.27,6.33,Low Soil Moisture,Warning
+SN-375,GW-002,Potato,Field-B,41.92,35.46,7.74,Heat Stress,Warning
+SN-372,GW-003,Tomato,Field-C,11.24,27.52,7.4,Low Soil Moisture,Critical
+SN-364,GW-001,Tomato,Field-A,25.79,35.55,7.38,Heat Stress,Warning
+SN-745,GW-002,Corn,Field-B,17.06,17.9,5.77,Low Soil Moisture,Warning
+SN-303,GW-003,Corn,Field-C,22.45,19.89,6.34,Low Soil Moisture,Warning
+SN-293,GW-002,Potato,Field-B,22.83,29.84,7.66,Low Soil Moisture,Warning
+SN-641,GW-002,Grape,Field-B,12.76,27.93,6.89,Low Soil Moisture,Critical
+SN-390,GW-002,Tomato,Field-B,21.12,36.66,6.79,Low Soil Moisture,Warning
+SN-829,GW-003,Corn,Field-C,15.46,15.04,7.75,Low Soil Moisture,Warning
+SN-173,GW-003,Grape,Field-C,17.48,27.75,6.97,Low Soil Moisture,Warning
+SN-216,GW-001,Tomato,Field-A,15.58,19.69,7.66,Low Soil Moisture,Warning
+SN-302,GW-002,Potato,Field-B,12.55,31.51,5.81,Low Soil Moisture,Critical
+SN-639,GW-001,Corn,Field-A,21.37,17.25,5.64,Low Soil Moisture,Warning
+SN-265,GW-001,Tomato,Field-A,42.51,37.74,6.59,Heat Stress,Warning
+SN-300,GW-001,Potato,Field-A,18.19,29.59,5.77,Low Soil Moisture,Warning
+SN-199,GW-001,Corn,Field-A,56.5,37.63,6.7,Heat Stress,Warning
+SN-758,GW-003,Grape,Field-C,17.14,33.58,5.91,Low Soil Moisture,Warning
+SN-727,GW-002,Corn,Field-B,16.81,26.26,6.56,Low Soil Moisture,Warning
+SN-154,GW-001,Tomato,Field-A,17.16,35.26,6.23,Low Soil Moisture,Warning
+SN-495,GW-001,Corn,Field-A,11.94,34.87,6.04,Low Soil Moisture,Critical
+SN-323,GW-002,Tomato,Field-B,12.45,20.18,7.58,Low Soil Moisture,Critical
+SN-649,GW-003,Grape,Field-C,13.62,28.98,6.5,Low Soil Moisture,Critical
+SN-722,GW-003,Potato,Field-C,17.36,22.78,5.51,Low Soil Moisture,Warning
+SN-711,GW-001,Potato,Field-A,21.63,25.34,5.56,Low Soil Moisture,Warning
+SN-931,GW-001,Grape,Field-A,14.45,33.39,5.61,Low Soil Moisture,Critical
+SN-569,GW-002,Corn,Field-B,20.6,34.79,7.28,Low Soil Moisture,Warning
+SN-304,GW-002,Grape,Field-B,24.79,18.18,7.59,Low Soil Moisture,Warning
+SN-833,GW-003,Corn,Field-C,14.53,19.08,5.63,Low Soil Moisture,Critical
+SN-419,GW-001,Corn,Field-A,54.12,36.92,7.24,Heat Stress,Warning
+SN-692,GW-001,Tomato,Field-A,16.95,37.57,6.4,Low Soil Moisture,Warning
+SN-458,GW-003,Corn,Field-C,51.97,37.77,7.03,Heat Stress,Warning
+SN-375,GW-002,Tomato,Field-B,15.61,17.17,6.07,Low Soil Moisture,Warning
+SN-869,GW-002,Grape,Field-B,15.39,36.49,5.62,Low Soil Moisture,Warning
+SN-917,GW-002,Grape,Field-B,36.73,37.15,7.34,Heat Stress,Warning
+SN-987,GW-002,Corn,Field-B,67.98,37.35,5.51,Heat Stress,Warning
+SN-820,GW-001,Grape,Field-A,16.5,33.65,7.06,Low Soil Moisture,Warning
+SN-967,GW-002,Grape,Field-B,69.77,37.25,6.82,Heat Stress,Warning
+SN-994,GW-003,Corn,Field-C,20.95,17.66,6.08,Low Soil Moisture,Warning
+SN-193,GW-003,Corn,Field-C,11.15,33.55,7.15,Low Soil Moisture,Critical
+SN-959,GW-003,Potato,Field-C,17.77,21.89,7.44,Low Soil Moisture,Warning
+SN-605,GW-001,Potato,Field-A,24.28,30.68,6.4,Low Soil Moisture,Warning
+SN-142,GW-002,Tomato,Field-B,13.82,21.38,6.23,Low Soil Moisture,Critical
+SN-551,GW-002,Tomato,Field-B,12.68,27.25,6.49,Low Soil Moisture,Critical
+SN-296,GW-001,Corn,Field-A,52.79,36.23,5.72,Heat Stress,Warning
+SN-147,GW-001,Grape,Field-A,63.69,37.22,6.65,Heat Stress,Warning
+SN-920,GW-001,Tomato,Field-A,23.46,25.9,5.79,Low Soil Moisture,Warning
+SN-188,GW-001,Potato,Field-A,51.7,35.44,6.58,Heat Stress,Warning
+SN-567,GW-002,Grape,Field-B,40.22,36.03,7.27,Heat Stress,Warning
+SN-302,GW-001,Tomato,Field-A,14.22,27.28,7.42,Low Soil Moisture,Critical
+SN-106,GW-002,Grape,Field-B,16.58,29.48,6.05,Low Soil Moisture,Warning
+SN-963,GW-003,Tomato,Field-C,50.39,37.0,7.0,Heat Stress,Warning
+SN-762,GW-002,Potato,Field-B,15.1,33.12,5.73,Low Soil Moisture,Warning
+SN-134,GW-002,Potato,Field-B,13.1,24.15,7.09,Low Soil Moisture,Critical
+SN-215,GW-002,Tomato,Field-B,16.82,22.99,5.88,Low Soil Moisture,Warning
+SN-473,GW-002,Grape,Field-B,19.76,29.08,6.91,Low Soil Moisture,Warning
+SN-226,GW-002,Corn,Field-B,23.88,27.77,6.32,Low Soil Moisture,Warning
+SN-457,GW-003,Grape,Field-C,14.5,21.68,6.39,Low Soil Moisture,Critical
+SN-625,GW-001,Potato,Field-A,37.18,37.61,7.65,Heat Stress,Warning
+SN-996,GW-002,Potato,Field-B,10.77,32.38,7.14,Low Soil Moisture,Critical
+SN-452,GW-002,Grape,Field-B,22.01,23.49,5.68,Low Soil Moisture,Warning
+SN-572,GW-001,Tomato,Field-A,12.46,30.84,7.24,Low Soil Moisture,Critical
+SN-770,GW-003,Grape,Field-C,61.54,36.93,6.3,Heat Stress,Warning
+SN-192,GW-002,Tomato,Field-B,38.29,35.57,6.19,Heat Stress,Warning
+SN-990,GW-001,Corn,Field-A,24.77,32.18,5.97,Low Soil Moisture,Warning
+SN-303,GW-003,Corn,Field-C,15.45,26.8,6.29,Low Soil Moisture,Warning
+SN-766,GW-001,Corn,Field-A,20.18,26.4,6.85,Low Soil Moisture,Warning
+SN-525,GW-003,Grape,Field-C,12.47,22.84,5.58,Low Soil Moisture,Critical
+SN-998,GW-001,Grape,Field-A,15.79,26.2,7.12,Low Soil Moisture,Warning
+SN-129,GW-003,Potato,Field-C,29.23,35.72,5.69,Heat Stress,Warning
+SN-877,GW-003,Potato,Field-C,17.51,15.27,5.99,Low Soil Moisture,Warning
+SN-318,GW-001,Grape,Field-A,11.05,15.44,5.94,Low Soil Moisture,Critical
+SN-425,GW-003,Potato,Field-C,11.96,25.45,7.54,Low Soil Moisture,Critical
+SN-124,GW-002,Tomato,Field-B,22.32,28.38,7.78,Low Soil Moisture,Warning
+SN-903,GW-003,Grape,Field-C,63.86,37.89,6.29,Heat Stress,Warning
+SN-709,GW-001,Grape,Field-A,14.45,20.87,6.3,Low Soil Moisture,Critical
+SN-159,GW-003,Tomato,Field-C,21.12,27.92,5.66,Low Soil Moisture,Warning
+SN-212,GW-002,Tomato,Field-B,14.63,37.73,5.92,Low Soil Moisture,Critical
+SN-505,GW-003,Corn,Field-C,17.93,26.2,6.65,Low Soil Moisture,Warning
+SN-950,GW-003,Corn,Field-C,12.02,31.69,7.07,Low Soil Moisture,Critical
+SN-375,GW-002,Grape,Field-B,11.75,17.46,7.76,Low Soil Moisture,Critical
+SN-311,GW-003,Corn,Field-C,18.96,26.01,5.57,Low Soil Moisture,Warning
+SN-934,GW-002,Corn,Field-B,54.02,37.75,7.47,Heat Stress,Warning
+SN-607,GW-003,Corn,Field-C,14.6,37.7,6.3,Low Soil Moisture,Critical
+SN-319,GW-001,Grape,Field-A,21.05,26.89,7.45,Low Soil Moisture,Warning
+SN-561,GW-003,Potato,Field-C,22.35,34.5,6.13,Low Soil Moisture,Warning
+SN-914,GW-001,Potato,Field-A,21.86,31.17,6.15,Low Soil Moisture,Warning
+SN-166,GW-002,Potato,Field-B,18.73,30.45,6.49,Low Soil Moisture,Warning
+SN-979,GW-001,Tomato,Field-A,16.25,28.85,6.15,Low Soil Moisture,Warning
+SN-825,GW-001,Corn,Field-A,14.87,24.26,6.91,Low Soil Moisture,Critical
+SN-793,GW-001,Corn,Field-A,45.64,36.99,7.69,Heat Stress,Warning
+SN-652,GW-002,Tomato,Field-B,24.4,25.66,7.49,Low Soil Moisture,Warning
+SN-283,GW-003,Tomato,Field-C,23.19,21.92,6.03,Low Soil Moisture,Warning
+SN-603,GW-003,Tomato,Field-C,33.25,35.49,5.77,Heat Stress,Warning
+SN-366,GW-001,Corn,Field-A,58.24,37.42,5.57,Heat Stress,Warning
+SN-966,GW-001,Grape,Field-A,18.7,32.26,6.48,Low Soil Moisture,Warning
+SN-787,GW-003,Potato,Field-C,17.72,29.43,6.48,Low Soil Moisture,Warning
+SN-406,GW-002,Potato,Field-B,21.12,35.3,6.45,Low Soil Moisture,Warning
+SN-762,GW-001,Grape,Field-A,36.9,35.91,6.38,Heat Stress,Warning
+SN-575,GW-003,Tomato,Field-C,16.98,26.2,6.14,Low Soil Moisture,Warning
+SN-356,GW-001,Tomato,Field-A,67.14,37.13,7.7,Heat Stress,Warning
+SN-420,GW-003,Potato,Field-C,11.26,32.97,5.86,Low Soil Moisture,Critical
+SN-940,GW-003,Grape,Field-C,18.01,16.69,6.48,Low Soil Moisture,Warning
+SN-954,GW-001,Tomato,Field-A,22.65,36.77,6.28,Low Soil Moisture,Warning
+SN-620,GW-001,Grape,Field-A,40.06,36.32,6.58,Heat Stress,Warning
+SN-521,GW-001,Grape,Field-A,12.65,22.2,5.74,Low Soil Moisture,Critical
+SN-884,GW-002,Corn,Field-B,10.33,32.09,7.42,Low Soil Moisture,Critical
+SN-980,GW-001,Potato,Field-A,24.88,23.8,7.78,Low Soil Moisture,Warning
+SN-338,GW-001,Grape,Field-A,20.58,16.13,6.19,Low Soil Moisture,Warning
+SN-500,GW-002,Potato,Field-B,22.75,30.97,5.57,Low Soil Moisture,Warning
+SN-947,GW-002,Potato,Field-B,15.21,18.47,6.98,Low Soil Moisture,Warning
+SN-254,GW-001,Potato,Field-A,59.25,37.3,5.62,Heat Stress,Warning
+SN-163,GW-002,Potato,Field-B,12.72,15.62,5.55,Low Soil Moisture,Critical
+SN-199,GW-003,Corn,Field-C,13.0,20.18,5.82,Low Soil Moisture,Critical
+SN-184,GW-003,Corn,Field-C,10.25,28.28,7.33,Low Soil Moisture,Critical
+SN-210,GW-001,Tomato,Field-A,23.57,24.39,7.77,Low Soil Moisture,Warning
+SN-403,GW-003,Grape,Field-C,11.92,33.65,7.0,Low Soil Moisture,Critical
+SN-496,GW-002,Tomato,Field-B,16.19,31.76,6.42,Low Soil Moisture,Warning
+SN-420,GW-001,Potato,Field-A,24.53,37.72,7.71,Low Soil Moisture,Warning
+SN-888,GW-001,Corn,Field-A,39.07,37.03,5.92,Heat Stress,Warning
+SN-900,GW-002,Corn,Field-B,22.14,33.54,6.19,Low Soil Moisture,Warning
+SN-501,GW-002,Potato,Field-B,23.83,35.26,6.71,Low Soil Moisture,Warning
+SN-940,GW-002,Corn,Field-B,23.79,36.34,7.55,Low Soil Moisture,Warning
+SN-759,GW-001,Potato,Field-A,57.57,36.57,5.61,Heat Stress,Warning
+SN-729,GW-002,Corn,Field-B,50.4,36.63,7.15,Heat Stress,Warning
+SN-607,GW-002,Potato,Field-B,16.56,26.22,6.53,Low Soil Moisture,Warning
+SN-104,GW-003,Grape,Field-C,10.79,37.28,7.14,Low Soil Moisture,Critical
+SN-602,GW-001,Corn,Field-A,14.25,30.34,7.48,Low Soil Moisture,Critical
+SN-673,GW-001,Corn,Field-A,16.65,30.72,6.46,Low Soil Moisture,Warning
+SN-268,GW-002,Tomato,Field-B,55.66,36.36,6.92,Heat Stress,Warning
+SN-868,GW-003,Potato,Field-C,64.92,37.29,7.77,Heat Stress,Warning
+SN-666,GW-002,Corn,Field-B,18.55,22.77,7.04,Low Soil Moisture,Warning
+SN-968,GW-003,Grape,Field-C,12.85,30.71,6.64,Low Soil Moisture,Critical
+SN-402,GW-001,Potato,Field-A,11.08,35.77,6.78,Low Soil Moisture,Critical
+SN-872,GW-001,Corn,Field-A,15.46,23.01,6.36,Low Soil Moisture,Warning
+SN-926,GW-002,Corn,Field-B,18.24,29.15,7.2,Low Soil Moisture,Warning
+SN-633,GW-002,Potato,Field-B,53.31,35.91,7.4,Heat Stress,Warning
+SN-910,GW-001,Tomato,Field-A,20.9,27.26,5.72,Low Soil Moisture,Warning
+SN-206,GW-001,Grape,Field-A,19.44,20.85,5.78,Low Soil Moisture,Warning
+SN-293,GW-002,Grape,Field-B,22.11,28.59,6.92,Low Soil Moisture,Warning
+SN-845,GW-003,Potato,Field-C,20.83,25.16,7.44,Low Soil Moisture,Warning
+SN-674,GW-003,Potato,Field-C,14.55,31.75,6.08,Low Soil Moisture,Critical
+SN-202,GW-002,Tomato,Field-B,27.63,37.44,7.18,Heat Stress,Warning
+SN-945,GW-001,Corn,Field-A,15.48,19.02,7.27,Low Soil Moisture,Warning
+SN-584,GW-002,Tomato,Field-B,14.6,37.48,6.99,Low Soil Moisture,Critical
+SN-168,GW-002,Tomato,Field-B,24.85,27.46,5.84,Low Soil Moisture,Warning
+SN-373,GW-003,Tomato,Field-C,19.9,28.45,7.46,Low Soil Moisture,Warning
+SN-933,GW-003,Corn,Field-C,14.22,23.75,7.33,Low Soil Moisture,Critical
+SN-175,GW-001,Grape,Field-A,68.94,35.73,6.9,Heat Stress,Warning
+SN-634,GW-002,Grape,Field-B,13.06,34.82,7.17,Low Soil Moisture,Critical
+SN-151,GW-002,Tomato,Field-B,12.66,19.94,5.81,Low Soil Moisture,Critical
+SN-568,GW-002,Tomato,Field-B,12.95,16.64,7.68,Low Soil Moisture,Critical
+SN-499,GW-003,Tomato,Field-C,65.19,36.53,5.68,Heat Stress,Warning
+SN-230,GW-002,Grape,Field-B,30.55,37.53,5.67,Heat Stress,Warning
+SN-490,GW-003,Corn,Field-C,42.07,37.29,5.83,Heat Stress,Warning
+SN-525,GW-001,Potato,Field-A,54.25,35.48,6.39,Heat Stress,Warning
+SN-504,GW-001,Grape,Field-A,21.5,31.66,7.55,Low Soil Moisture,Warning
+SN-612,GW-003,Grape,Field-C,36.46,36.96,5.78,Heat Stress,Warning
+SN-733,GW-002,Tomato,Field-B,42.38,36.06,6.16,Heat Stress,Warning
+SN-248,GW-001,Grape,Field-A,10.63,33.15,5.77,Low Soil Moisture,Critical
+SN-192,GW-003,Corn,Field-C,16.13,22.62,6.5,Low Soil Moisture,Warning
+SN-150,GW-003,Tomato,Field-C,64.96,36.37,6.61,Heat Stress,Warning
+SN-508,GW-003,Tomato,Field-C,23.8,31.24,5.7,Low Soil Moisture,Warning
+SN-489,GW-001,Corn,Field-A,20.52,23.85,7.39,Low Soil Moisture,Warning
+SN-250,GW-003,Tomato,Field-C,17.32,27.91,7.16,Low Soil Moisture,Warning
+SN-739,GW-003,Corn,Field-C,20.28,17.43,5.5,Low Soil Moisture,Warning
+SN-949,GW-002,Grape,Field-B,45.24,35.3,7.11,Heat Stress,Warning
+SN-556,GW-003,Tomato,Field-C,10.52,27.05,5.93,Low Soil Moisture,Critical
+SN-198,GW-002,Corn,Field-B,13.04,27.2,6.49,Low Soil Moisture,Critical
+SN-112,GW-001,Tomato,Field-A,15.9,30.41,5.93,Low Soil Moisture,Warning
+SN-645,GW-003,Corn,Field-C,55.97,37.61,7.54,Heat Stress,Warning
+SN-666,GW-001,Potato,Field-A,22.25,31.15,5.55,Low Soil Moisture,Warning
+SN-909,GW-001,Potato,Field-A,12.05,34.17,7.75,Low Soil Moisture,Critical
+SN-937,GW-002,Corn,Field-B,12.34,27.77,6.4,Low Soil Moisture,Critical
+SN-833,GW-002,Potato,Field-B,63.42,36.7,7.64,Heat Stress,Warning
+SN-352,GW-003,Tomato,Field-C,41.24,36.77,5.67,Heat Stress,Warning
+SN-791,GW-002,Corn,Field-B,20.42,15.51,7.12,Low Soil Moisture,Warning
+SN-358,GW-002,Corn,Field-B,13.49,22.79,6.88,Low Soil Moisture,Critical
+SN-415,GW-003,Tomato,Field-C,55.94,36.27,6.61,Heat Stress,Warning
+SN-130,GW-002,Corn,Field-B,21.55,31.34,6.36,Low Soil Moisture,Warning
+SN-727,GW-003,Tomato,Field-C,23.23,26.4,6.21,Low Soil Moisture,Warning
+SN-938,GW-002,Tomato,Field-B,10.63,31.81,5.72,Low Soil Moisture,Critical
+SN-756,GW-002,Potato,Field-B,41.21,36.68,7.57,Heat Stress,Warning
+SN-283,GW-002,Grape,Field-B,14.96,34.87,5.6,Low Soil Moisture,Critical
+SN-322,GW-001,Grape,Field-A,12.89,22.01,6.5,Low Soil Moisture,Critical
+SN-321,GW-002,Potato,Field-B,61.01,35.16,6.8,Heat Stress,Warning
+SN-374,GW-003,Tomato,Field-C,24.57,35.47,7.38,Low Soil Moisture,Warning
+SN-532,GW-001,Grape,Field-A,54.89,36.03,5.98,Heat Stress,Warning
+SN-553,GW-001,Potato,Field-A,24.04,20.76,7.79,Low Soil Moisture,Warning
+SN-556,GW-003,Tomato,Field-C,11.56,35.46,5.7,Low Soil Moisture,Critical
+SN-963,GW-003,Tomato,Field-C,14.69,25.5,6.26,Low Soil Moisture,Critical
+SN-675,GW-003,Potato,Field-C,66.53,36.64,5.99,Heat Stress,Warning
+SN-122,GW-003,Potato,Field-C,13.39,15.6,6.97,Low Soil Moisture,Critical
+SN-540,GW-003,Tomato,Field-C,67.4,36.58,6.75,Heat Stress,Warning
+SN-417,GW-002,Corn,Field-B,23.04,36.45,7.31,Low Soil Moisture,Warning
+SN-789,GW-002,Tomato,Field-B,61.51,37.76,6.12,Heat Stress,Warning
+SN-927,GW-002,Tomato,Field-B,53.58,35.03,6.02,Heat Stress,Warning
+SN-270,GW-002,Grape,Field-B,59.92,35.77,6.02,Heat Stress,Warning
+SN-506,GW-003,Tomato,Field-C,15.86,34.89,7.43,Low Soil Moisture,Warning
+SN-488,GW-001,Potato,Field-A,36.68,37.71,6.84,Heat Stress,Warning
+SN-852,GW-002,Tomato,Field-B,11.3,24.51,7.26,Low Soil Moisture,Critical
+SN-546,GW-002,Grape,Field-B,17.32,24.67,7.06,Low Soil Moisture,Warning
+SN-523,GW-001,Potato,Field-A,24.61,17.05,5.54,Low Soil Moisture,Warning
+SN-716,GW-002,Grape,Field-B,11.0,29.39,5.76,Low Soil Moisture,Critical
+SN-489,GW-002,Grape,Field-B,10.94,17.78,6.76,Low Soil Moisture,Critical
+SN-680,GW-003,Grape,Field-C,26.27,35.65,7.66,Heat Stress,Warning
+SN-543,GW-002,Potato,Field-B,52.18,35.26,6.98,Heat Stress,Warning
+SN-178,GW-001,Corn,Field-A,23.29,34.04,5.73,Low Soil Moisture,Warning
+SN-439,GW-002,Potato,Field-B,68.8,37.05,7.23,Heat Stress,Warning
+SN-902,GW-003,Tomato,Field-C,18.91,33.5,6.8,Low Soil Moisture,Warning

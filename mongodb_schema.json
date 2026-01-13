@@ -1,0 +1,97 @@
+{
+  "database": "agri_db",
+  "collections": {
+    "sensor_data": {
+      "description": "Raw sensor readings (backup/archival)",
+      "sample_document": {
+        "_id": "ObjectId",
+        "sensor_id": "SN-247",
+        "gateway_id": "GW-001",
+        "timestamp": "ISODate",
+        "plant_type": "Tomato|Potato|Corn|Grape",
+        "location": {
+          "type": "Point",
+          "coordinates": [-7.5898, 33.5731]
+        },
+        "measurements": {
+          "soil_moisture": "Number (0-100)",
+          "temperature": "Number (°C)",
+          "humidity": "Number (0-100)",
+          "ph_level": "Number (4-9)",
+          "light_intensity": "Number (lux)"
+        },
+        "disease_info": {
+          "detected": "String",
+          "confidence": "Number (0-1)"
+        },
+        "batch_id": "String"
+      },
+      "indexes": ["timestamp", "plant_type", "sensor_id", "location (2dsphere)"]
+    },
+    
+    "crop_stats": {
+      "description": "Aggregated statistics by plant type (Spark output)",
+      "sample_document": {
+        "_id": "ObjectId",
+        "plant_type": "Tomato",
+        "sample_count": 1247,
+        "avg_humidity": 67.8,
+        "avg_temp": 24.3,
+        "avg_soil_moisture": 43.6,
+        "avg_ph": 6.7,
+        "avg_light": 825.3,
+        "min_temp": 18.2,
+        "max_temp": 31.5,
+        "stddev_moisture": 8.5
+      },
+      "indexes": ["plant_type"]
+    },
+    
+    "disease_frequency": {
+      "description": "Disease occurrence analysis (Spark output)",
+      "sample_document": {
+        "_id": "ObjectId",
+        "plant_type": "Tomato",
+        "disease_detected": "Early Blight",
+        "occurrence_count": 15,
+        "avg_humidity": 76.3,
+        "avg_temp": 26.1,
+        "avg_soil_moisture": 48.2
+      },
+      "indexes": ["plant_type", "disease_detected"]
+    },
+    
+    "disease_alerts": {
+      "description": "Active disease risk alerts (Spark output)",
+      "sample_document": {
+        "_id": "ObjectId",
+        "plant_type": "Tomato",
+        "disease_name": "Early Blight",
+        "field": "Field-A",
+        "frequency": 15,
+        "avg_humidity": 76.3,
+        "avg_temp": 26.1,
+        "severity": "High|Medium|Low",
+        "status": "Active|Resolved"
+      },
+      "indexes": ["plant_type", "status", "severity"]
+    },
+    
+    "anomaly_reports": {
+      "description": "Detected sensor anomalies (Spark output)",
+      "sample_document": {
+        "_id": "ObjectId",
+        "sensor_id": "SN-158",
+        "gateway_id": "GW-001",
+        "plant_type": "Potato",
+        "field": "Field-B",
+        "soil_moisture": 12.3,
+        "temperature": 36.5,
+        "ph_level": 5.2,
+        "anomaly_type": "Low Soil Moisture|Oversaturated Soil|Heat Stress|Soil Too Acidic|Soil Too Alkaline",
+        "severity": "Critical|Warning"
+      },
+      "indexes": ["anomaly_type", "severity", "plant_type"]
+    }
+  }
+}

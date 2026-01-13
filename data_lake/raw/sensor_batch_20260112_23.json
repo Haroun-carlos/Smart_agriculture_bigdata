@@ -1,0 +1,2202 @@
+[
+  {
+    "sensor_id": "SN-338",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-13T00:08:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 20.58,
+      "temperature": 16.13,
+      "humidity": 61.13,
+      "ph_level": 6.19,
+      "light_intensity": 955.7
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.94
+    }
+  },
+  {
+    "sensor_id": "SN-675",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-13T00:11:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 62.86,
+      "temperature": 32.69,
+      "humidity": 73.78,
+      "ph_level": 5.8,
+      "light_intensity": 449.6
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.98
+    }
+  },
+  {
+    "sensor_id": "SN-500",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-13T00:09:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 22.75,
+      "temperature": 30.97,
+      "humidity": 23.18,
+      "ph_level": 5.57,
+      "light_intensity": 1009.2
+    },
+    "disease_info": {
+      "detected": "Late Blight",
+      "confidence": 0.85
+    }
+  },
+  {
+    "sensor_id": "SN-947",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:57:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 15.21,
+      "temperature": 18.47,
+      "humidity": 63.65,
+      "ph_level": 6.98,
+      "light_intensity": 982.3
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.87
+    }
+  },
+  {
+    "sensor_id": "SN-399",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:59:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 66.92,
+      "temperature": 16.92,
+      "humidity": 92.49,
+      "ph_level": 7.49,
+      "light_intensity": 398.9
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.9
+    }
+  },
+  {
+    "sensor_id": "SN-254",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:47:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 59.25,
+      "temperature": 37.3,
+      "humidity": 65.46,
+      "ph_level": 5.62,
+      "light_intensity": 455.2
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.85
+    }
+  },
+  {
+    "sensor_id": "SN-788",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:51:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 65.25,
+      "temperature": 33.41,
+      "humidity": 92.12,
+      "ph_level": 6.73,
+      "light_intensity": 844.7
+    },
+    "disease_info": {
+      "detected": "Early Blight",
+      "confidence": 0.87
+    }
+  },
+  {
+    "sensor_id": "SN-630",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:03:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 26.24,
+      "temperature": 24.2,
+      "humidity": 75.47,
+      "ph_level": 6.41,
+      "light_intensity": 585.1
+    },
+    "disease_info": {
+      "detected": "Early Blight",
+      "confidence": 0.97
+    }
+  },
+  {
+    "sensor_id": "SN-396",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:05:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 25.5,
+      "temperature": 28.27,
+      "humidity": 78.63,
+      "ph_level": 7.2,
+      "light_intensity": 883.5
+    },
+    "disease_info": {
+      "detected": "Late Blight",
+      "confidence": 0.97
+    }
+  },
+  {
+    "sensor_id": "SN-809",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:50:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 52.15,
+      "temperature": 16.04,
+      "humidity": 60.76,
+      "ph_level": 5.58,
+      "light_intensity": 303.9
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.9
+    }
+  },
+  {
+    "sensor_id": "SN-155",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:12:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 53.33,
+      "temperature": 17.83,
+      "humidity": 77.08,
+      "ph_level": 6.48,
+      "light_intensity": 408.5
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.81
+    }
+  },
+  {
+    "sensor_id": "SN-163",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:59:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 12.72,
+      "temperature": 15.62,
+      "humidity": 34.24,
+      "ph_level": 5.55,
+      "light_intensity": 338.2
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.96
+    }
+  },
+  {
+    "sensor_id": "SN-398",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:09:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 49.35,
+      "temperature": 23.31,
+      "humidity": 66.47,
+      "ph_level": 6.2,
+      "light_intensity": 1082.5
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.86
+    }
+  },
+  {
+    "sensor_id": "SN-972",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-13T00:02:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 34.15,
+      "temperature": 18.52,
+      "humidity": 50.86,
+      "ph_level": 7.36,
+      "light_intensity": 925.1
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.95
+    }
+  },
+  {
+    "sensor_id": "SN-248",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-13T00:10:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 37.62,
+      "temperature": 17.04,
+      "humidity": 90.59,
+      "ph_level": 7.55,
+      "light_intensity": 1160.1
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.91
+    }
+  },
+  {
+    "sensor_id": "SN-597",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:48:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 44.57,
+      "temperature": 22.58,
+      "humidity": 55.95,
+      "ph_level": 5.79,
+      "light_intensity": 246.9
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.95
+    }
+  },
+  {
+    "sensor_id": "SN-966",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:00:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 51.18,
+      "temperature": 34.66,
+      "humidity": 82.73,
+      "ph_level": 7.59,
+      "light_intensity": 1153.4
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.81
+    }
+  },
+  {
+    "sensor_id": "SN-776",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:54:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 28.47,
+      "temperature": 32.09,
+      "humidity": 22.08,
+      "ph_level": 5.8,
+      "light_intensity": 751.4
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.87
+    }
+  },
+  {
+    "sensor_id": "SN-160",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:01:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 63.84,
+      "temperature": 28.6,
+      "humidity": 84.58,
+      "ph_level": 6.47,
+      "light_intensity": 630.5
+    },
+    "disease_info": {
+      "detected": "Leaf Blight",
+      "confidence": 0.98
+    }
+  },
+  {
+    "sensor_id": "SN-552",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:45:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 26.15,
+      "temperature": 21.65,
+      "humidity": 49.21,
+      "ph_level": 7.47,
+      "light_intensity": 759.2
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.94
+    }
+  },
+  {
+    "sensor_id": "SN-878",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:09:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 60.61,
+      "temperature": 19.01,
+      "humidity": 90.06,
+      "ph_level": 5.68,
+      "light_intensity": 572.4
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.83
+    }
+  },
+  {
+    "sensor_id": "SN-199",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:45:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 13.0,
+      "temperature": 20.18,
+      "humidity": 84.45,
+      "ph_level": 5.82,
+      "light_intensity": 505.1
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.89
+    }
+  },
+  {
+    "sensor_id": "SN-184",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:12:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 10.25,
+      "temperature": 28.28,
+      "humidity": 71.49,
+      "ph_level": 7.33,
+      "light_intensity": 751.5
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.92
+    }
+  },
+  {
+    "sensor_id": "SN-722",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:46:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 38.22,
+      "temperature": 34.4,
+      "humidity": 50.49,
+      "ph_level": 5.64,
+      "light_intensity": 261.3
+    },
+    "disease_info": {
+      "detected": "Late Blight",
+      "confidence": 0.96
+    }
+  },
+  {
+    "sensor_id": "SN-674",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-13T00:09:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 67.45,
+      "temperature": 22.64,
+      "humidity": 35.62,
+      "ph_level": 7.33,
+      "light_intensity": 1157.3
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.85
+    }
+  },
+  {
+    "sensor_id": "SN-680",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:55:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 46.74,
+      "temperature": 34.19,
+      "humidity": 34.98,
+      "ph_level": 5.79,
+      "light_intensity": 596.3
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.89
+    }
+  },
+  {
+    "sensor_id": "SN-392",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:52:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 45.02,
+      "temperature": 27.18,
+      "humidity": 28.3,
+      "ph_level": 7.13,
+      "light_intensity": 373.9
+    },
+    "disease_info": {
+      "detected": "Late Blight",
+      "confidence": 0.84
+    }
+  },
+  {
+    "sensor_id": "SN-210",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-13T00:07:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 23.57,
+      "temperature": 24.39,
+      "humidity": 36.98,
+      "ph_level": 7.77,
+      "light_intensity": 347.7
+    },
+    "disease_info": {
+      "detected": "Early Blight",
+      "confidence": 0.83
+    }
+  },
+  {
+    "sensor_id": "SN-403",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:12:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 11.92,
+      "temperature": 33.65,
+      "humidity": 31.76,
+      "ph_level": 7.0,
+      "light_intensity": 903.7
+    },
+    "disease_info": {
+      "detected": "Black Rot",
+      "confidence": 0.89
+    }
+  },
+  {
+    "sensor_id": "SN-496",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:48:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 16.19,
+      "temperature": 31.76,
+      "humidity": 22.73,
+      "ph_level": 6.42,
+      "light_intensity": 463.5
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.9
+    }
+  },
+  {
+    "sensor_id": "SN-420",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-13T00:08:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 24.53,
+      "temperature": 37.72,
+      "humidity": 75.42,
+      "ph_level": 7.71,
+      "light_intensity": 293.0
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.91
+    }
+  },
+  {
+    "sensor_id": "SN-288",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:42:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 44.01,
+      "temperature": 26.21,
+      "humidity": 73.93,
+      "ph_level": 7.06,
+      "light_intensity": 900.9
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.84
+    }
+  },
+  {
+    "sensor_id": "SN-645",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:42:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 49.05,
+      "temperature": 28.56,
+      "humidity": 48.82,
+      "ph_level": 5.82,
+      "light_intensity": 1012.2
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.95
+    }
+  },
+  {
+    "sensor_id": "SN-962",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:03:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 28.47,
+      "temperature": 21.48,
+      "humidity": 34.19,
+      "ph_level": 7.51,
+      "light_intensity": 541.8
+    },
+    "disease_info": {
+      "detected": "Gray Leaf Spot",
+      "confidence": 0.81
+    }
+  },
+  {
+    "sensor_id": "SN-566",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:57:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 27.4,
+      "temperature": 28.06,
+      "humidity": 45.14,
+      "ph_level": 6.85,
+      "light_intensity": 804.3
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.92
+    }
+  },
+  {
+    "sensor_id": "SN-888",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:48:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 39.07,
+      "temperature": 37.03,
+      "humidity": 94.39,
+      "ph_level": 5.92,
+      "light_intensity": 702.7
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.94
+    }
+  },
+  {
+    "sensor_id": "SN-900",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-13T00:04:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 22.14,
+      "temperature": 33.54,
+      "humidity": 66.4,
+      "ph_level": 6.19,
+      "light_intensity": 1189.2
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.94
+    }
+  },
+  {
+    "sensor_id": "SN-501",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-13T00:06:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 23.83,
+      "temperature": 35.26,
+      "humidity": 74.12,
+      "ph_level": 6.71,
+      "light_intensity": 1043.2
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.93
+    }
+  },
+  {
+    "sensor_id": "SN-724",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:42:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 33.18,
+      "temperature": 30.78,
+      "humidity": 57.28,
+      "ph_level": 5.76,
+      "light_intensity": 574.6
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.87
+    }
+  },
+  {
+    "sensor_id": "SN-151",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:47:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 62.07,
+      "temperature": 34.47,
+      "humidity": 90.6,
+      "ph_level": 7.64,
+      "light_intensity": 969.2
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.94
+    }
+  },
+  {
+    "sensor_id": "SN-865",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:57:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 35.07,
+      "temperature": 33.84,
+      "humidity": 72.06,
+      "ph_level": 6.65,
+      "light_intensity": 1184.2
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.8
+    }
+  },
+  {
+    "sensor_id": "SN-940",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:57:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 23.79,
+      "temperature": 36.34,
+      "humidity": 40.97,
+      "ph_level": 7.55,
+      "light_intensity": 688.4
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.84
+    }
+  },
+  {
+    "sensor_id": "SN-657",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:08:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 55.98,
+      "temperature": 19.78,
+      "humidity": 57.08,
+      "ph_level": 5.96,
+      "light_intensity": 618.0
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.84
+    }
+  },
+  {
+    "sensor_id": "SN-966",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:03:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 49.29,
+      "temperature": 26.94,
+      "humidity": 74.6,
+      "ph_level": 7.03,
+      "light_intensity": 691.1
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.95
+    }
+  },
+  {
+    "sensor_id": "SN-858",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:03:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 30.84,
+      "temperature": 32.44,
+      "humidity": 66.73,
+      "ph_level": 6.1,
+      "light_intensity": 636.8
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.81
+    }
+  },
+  {
+    "sensor_id": "SN-651",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:52:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 41.9,
+      "temperature": 28.01,
+      "humidity": 50.07,
+      "ph_level": 6.08,
+      "light_intensity": 453.7
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.92
+    }
+  },
+  {
+    "sensor_id": "SN-950",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:10:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 55.14,
+      "temperature": 29.76,
+      "humidity": 22.56,
+      "ph_level": 6.14,
+      "light_intensity": 373.7
+    },
+    "disease_info": {
+      "detected": "Early Blight",
+      "confidence": 0.85
+    }
+  },
+  {
+    "sensor_id": "SN-108",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:48:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 40.91,
+      "temperature": 27.92,
+      "humidity": 65.89,
+      "ph_level": 7.74,
+      "light_intensity": 596.6
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.87
+    }
+  },
+  {
+    "sensor_id": "SN-759",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:51:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 57.57,
+      "temperature": 36.57,
+      "humidity": 35.67,
+      "ph_level": 5.61,
+      "light_intensity": 1137.8
+    },
+    "disease_info": {
+      "detected": "Late Blight",
+      "confidence": 0.83
+    }
+  },
+  {
+    "sensor_id": "SN-901",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:43:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 26.1,
+      "temperature": 18.15,
+      "humidity": 68.2,
+      "ph_level": 6.83,
+      "light_intensity": 234.0
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.83
+    }
+  },
+  {
+    "sensor_id": "SN-729",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:43:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 50.4,
+      "temperature": 36.63,
+      "humidity": 79.61,
+      "ph_level": 7.15,
+      "light_intensity": 253.0
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.94
+    }
+  },
+  {
+    "sensor_id": "SN-585",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:43:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 62.54,
+      "temperature": 22.41,
+      "humidity": 61.83,
+      "ph_level": 7.75,
+      "light_intensity": 221.4
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.9
+    }
+  },
+  {
+    "sensor_id": "SN-607",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:55:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 16.56,
+      "temperature": 26.22,
+      "humidity": 80.13,
+      "ph_level": 6.53,
+      "light_intensity": 340.1
+    },
+    "disease_info": {
+      "detected": "Early Blight",
+      "confidence": 0.84
+    }
+  },
+  {
+    "sensor_id": "SN-104",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:05:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 10.79,
+      "temperature": 37.28,
+      "humidity": 75.46,
+      "ph_level": 7.14,
+      "light_intensity": 786.1
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.83
+    }
+  },
+  {
+    "sensor_id": "SN-602",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-13T00:12:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 14.25,
+      "temperature": 30.34,
+      "humidity": 33.42,
+      "ph_level": 7.48,
+      "light_intensity": 745.2
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.95
+    }
+  },
+  {
+    "sensor_id": "SN-673",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-13T00:09:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 16.65,
+      "temperature": 30.72,
+      "humidity": 50.51,
+      "ph_level": 6.46,
+      "light_intensity": 1172.6
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.98
+    }
+  },
+  {
+    "sensor_id": "SN-746",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-13T00:08:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 56.18,
+      "temperature": 18.38,
+      "humidity": 22.9,
+      "ph_level": 6.01,
+      "light_intensity": 707.9
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.87
+    }
+  },
+  {
+    "sensor_id": "SN-676",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-13T00:05:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 50.05,
+      "temperature": 24.34,
+      "humidity": 21.11,
+      "ph_level": 6.91,
+      "light_intensity": 219.1
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.83
+    }
+  },
+  {
+    "sensor_id": "SN-268",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:47:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 55.66,
+      "temperature": 36.36,
+      "humidity": 93.54,
+      "ph_level": 6.92,
+      "light_intensity": 763.1
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.93
+    }
+  },
+  {
+    "sensor_id": "SN-499",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:54:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 62.53,
+      "temperature": 25.87,
+      "humidity": 87.64,
+      "ph_level": 6.02,
+      "light_intensity": 721.6
+    },
+    "disease_info": {
+      "detected": "Esca (Black Measles)",
+      "confidence": 0.82
+    }
+  },
+  {
+    "sensor_id": "SN-500",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:42:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 65.61,
+      "temperature": 21.15,
+      "humidity": 31.78,
+      "ph_level": 7.05,
+      "light_intensity": 230.0
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.95
+    }
+  },
+  {
+    "sensor_id": "SN-973",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-13T00:08:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 58.59,
+      "temperature": 19.57,
+      "humidity": 20.43,
+      "ph_level": 6.83,
+      "light_intensity": 613.4
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.87
+    }
+  },
+  {
+    "sensor_id": "SN-868",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:53:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 64.92,
+      "temperature": 37.29,
+      "humidity": 22.18,
+      "ph_level": 7.77,
+      "light_intensity": 1151.7
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.81
+    }
+  },
+  {
+    "sensor_id": "SN-582",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:59:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 43.9,
+      "temperature": 32.16,
+      "humidity": 80.39,
+      "ph_level": 6.77,
+      "light_intensity": 648.4
+    },
+    "disease_info": {
+      "detected": "Septoria Leaf Spot",
+      "confidence": 0.87
+    }
+  },
+  {
+    "sensor_id": "SN-666",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:55:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 18.55,
+      "temperature": 22.77,
+      "humidity": 27.92,
+      "ph_level": 7.04,
+      "light_intensity": 1111.4
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.87
+    }
+  },
+  {
+    "sensor_id": "SN-782",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:46:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 62.88,
+      "temperature": 30.14,
+      "humidity": 83.78,
+      "ph_level": 7.02,
+      "light_intensity": 1053.7
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.91
+    }
+  },
+  {
+    "sensor_id": "SN-587",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:59:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 58.65,
+      "temperature": 33.57,
+      "humidity": 74.39,
+      "ph_level": 6.14,
+      "light_intensity": 352.1
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.83
+    }
+  },
+  {
+    "sensor_id": "SN-179",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:45:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 50.86,
+      "temperature": 32.23,
+      "humidity": 41.36,
+      "ph_level": 6.15,
+      "light_intensity": 379.5
+    },
+    "disease_info": {
+      "detected": "Leaf Mold",
+      "confidence": 0.8
+    }
+  },
+  {
+    "sensor_id": "SN-518",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:56:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 44.28,
+      "temperature": 19.7,
+      "humidity": 78.12,
+      "ph_level": 6.63,
+      "light_intensity": 714.8
+    },
+    "disease_info": {
+      "detected": "Common Rust",
+      "confidence": 0.81
+    }
+  },
+  {
+    "sensor_id": "SN-968",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:09:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 12.85,
+      "temperature": 30.71,
+      "humidity": 21.42,
+      "ph_level": 6.64,
+      "light_intensity": 308.0
+    },
+    "disease_info": {
+      "detected": "Leaf Blight",
+      "confidence": 0.84
+    }
+  },
+  {
+    "sensor_id": "SN-402",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:52:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 11.08,
+      "temperature": 35.77,
+      "humidity": 71.15,
+      "ph_level": 6.78,
+      "light_intensity": 699.6
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.97
+    }
+  },
+  {
+    "sensor_id": "SN-872",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:50:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 15.46,
+      "temperature": 23.01,
+      "humidity": 32.2,
+      "ph_level": 6.36,
+      "light_intensity": 687.2
+    },
+    "disease_info": {
+      "detected": "Gray Leaf Spot",
+      "confidence": 0.89
+    }
+  },
+  {
+    "sensor_id": "SN-926",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-13T00:04:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 18.24,
+      "temperature": 29.15,
+      "humidity": 35.34,
+      "ph_level": 7.2,
+      "light_intensity": 978.3
+    },
+    "disease_info": {
+      "detected": "Common Rust",
+      "confidence": 0.89
+    }
+  },
+  {
+    "sensor_id": "SN-996",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:45:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 52.46,
+      "temperature": 22.37,
+      "humidity": 24.79,
+      "ph_level": 6.61,
+      "light_intensity": 1006.7
+    },
+    "disease_info": {
+      "detected": "Black Rot",
+      "confidence": 0.93
+    }
+  },
+  {
+    "sensor_id": "SN-633",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:52:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 53.31,
+      "temperature": 35.91,
+      "humidity": 36.08,
+      "ph_level": 7.4,
+      "light_intensity": 861.0
+    },
+    "disease_info": {
+      "detected": "Late Blight",
+      "confidence": 0.88
+    }
+  },
+  {
+    "sensor_id": "SN-919",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:07:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 54.27,
+      "temperature": 30.98,
+      "humidity": 46.03,
+      "ph_level": 6.82,
+      "light_intensity": 836.8
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.93
+    }
+  },
+  {
+    "sensor_id": "SN-201",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-13T00:07:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 64.72,
+      "temperature": 29.82,
+      "humidity": 91.26,
+      "ph_level": 7.72,
+      "light_intensity": 652.0
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.83
+    }
+  },
+  {
+    "sensor_id": "SN-910",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:50:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 20.9,
+      "temperature": 27.26,
+      "humidity": 21.47,
+      "ph_level": 5.72,
+      "light_intensity": 569.9
+    },
+    "disease_info": {
+      "detected": "Leaf Mold",
+      "confidence": 0.85
+    }
+  },
+  {
+    "sensor_id": "SN-848",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:44:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 28.95,
+      "temperature": 15.68,
+      "humidity": 32.03,
+      "ph_level": 7.43,
+      "light_intensity": 1111.4
+    },
+    "disease_info": {
+      "detected": "Esca (Black Measles)",
+      "confidence": 0.83
+    }
+  },
+  {
+    "sensor_id": "SN-100",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:53:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 58.47,
+      "temperature": 32.88,
+      "humidity": 58.67,
+      "ph_level": 6.92,
+      "light_intensity": 375.8
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.92
+    }
+  },
+  {
+    "sensor_id": "SN-206",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-13T00:07:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 19.44,
+      "temperature": 20.85,
+      "humidity": 55.63,
+      "ph_level": 5.78,
+      "light_intensity": 971.4
+    },
+    "disease_info": {
+      "detected": "Esca (Black Measles)",
+      "confidence": 0.88
+    }
+  },
+  {
+    "sensor_id": "SN-372",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-13T00:02:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 56.04,
+      "temperature": 18.56,
+      "humidity": 52.69,
+      "ph_level": 7.6,
+      "light_intensity": 306.6
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.88
+    }
+  },
+  {
+    "sensor_id": "SN-742",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-13T00:11:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 37.6,
+      "temperature": 29.69,
+      "humidity": 88.0,
+      "ph_level": 6.29,
+      "light_intensity": 513.2
+    },
+    "disease_info": {
+      "detected": "Early Blight",
+      "confidence": 0.92
+    }
+  },
+  {
+    "sensor_id": "SN-265",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:00:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 27.49,
+      "temperature": 33.83,
+      "humidity": 34.08,
+      "ph_level": 5.71,
+      "light_intensity": 342.5
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.91
+    }
+  },
+  {
+    "sensor_id": "SN-472",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:51:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 47.7,
+      "temperature": 31.86,
+      "humidity": 62.45,
+      "ph_level": 6.06,
+      "light_intensity": 703.7
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.89
+    }
+  },
+  {
+    "sensor_id": "SN-293",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-13T00:08:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 22.11,
+      "temperature": 28.59,
+      "humidity": 94.98,
+      "ph_level": 6.92,
+      "light_intensity": 462.5
+    },
+    "disease_info": {
+      "detected": "Black Rot",
+      "confidence": 0.93
+    }
+  },
+  {
+    "sensor_id": "SN-961",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-13T00:02:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 37.6,
+      "temperature": 27.23,
+      "humidity": 30.49,
+      "ph_level": 7.48,
+      "light_intensity": 484.2
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.82
+    }
+  },
+  {
+    "sensor_id": "SN-845",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-13T00:03:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 20.83,
+      "temperature": 25.16,
+      "humidity": 29.12,
+      "ph_level": 7.44,
+      "light_intensity": 891.7
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.82
+    }
+  },
+  {
+    "sensor_id": "SN-728",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:45:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 40.58,
+      "temperature": 23.18,
+      "humidity": 23.81,
+      "ph_level": 6.66,
+      "light_intensity": 208.9
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.87
+    }
+  },
+  {
+    "sensor_id": "SN-674",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:48:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 14.55,
+      "temperature": 31.75,
+      "humidity": 25.35,
+      "ph_level": 6.08,
+      "light_intensity": 615.6
+    },
+    "disease_info": {
+      "detected": "Late Blight",
+      "confidence": 0.83
+    }
+  },
+  {
+    "sensor_id": "SN-558",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-13T00:07:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 43.72,
+      "temperature": 21.85,
+      "humidity": 35.32,
+      "ph_level": 6.44,
+      "light_intensity": 949.5
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.91
+    }
+  },
+  {
+    "sensor_id": "SN-358",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:52:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 43.46,
+      "temperature": 27.5,
+      "humidity": 86.63,
+      "ph_level": 7.42,
+      "light_intensity": 661.5
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.94
+    }
+  },
+  {
+    "sensor_id": "SN-738",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-13T00:06:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 52.08,
+      "temperature": 25.0,
+      "humidity": 87.09,
+      "ph_level": 5.73,
+      "light_intensity": 222.2
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.82
+    }
+  },
+  {
+    "sensor_id": "SN-202",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:52:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 27.63,
+      "temperature": 37.44,
+      "humidity": 33.21,
+      "ph_level": 7.18,
+      "light_intensity": 621.4
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.84
+    }
+  },
+  {
+    "sensor_id": "SN-367",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-13T00:07:53.909414",
+    "plant_type": "Potato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 34.35,
+      "temperature": 33.51,
+      "humidity": 89.11,
+      "ph_level": 6.84,
+      "light_intensity": 567.1
+    },
+    "disease_info": {
+      "detected": "Late Blight",
+      "confidence": 0.81
+    }
+  },
+  {
+    "sensor_id": "SN-945",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-13T00:00:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 15.48,
+      "temperature": 19.02,
+      "humidity": 87.06,
+      "ph_level": 7.27,
+      "light_intensity": 520.7
+    },
+    "disease_info": {
+      "detected": "Common Rust",
+      "confidence": 0.95
+    }
+  },
+  {
+    "sensor_id": "SN-722",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-13T00:02:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 43.67,
+      "temperature": 21.92,
+      "humidity": 58.5,
+      "ph_level": 5.92,
+      "light_intensity": 601.6
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.92
+    }
+  },
+  {
+    "sensor_id": "SN-180",
+    "gateway_id": "GW-003",
+    "timestamp": "2026-01-12T23:54:53.909414",
+    "plant_type": "Grape",
+    "location": {
+      "lat": 33.572,
+      "lon": -7.5885
+    },
+    "field": "Field-C",
+    "measurements": {
+      "soil_moisture": 57.44,
+      "temperature": 23.44,
+      "humidity": 54.32,
+      "ph_level": 7.46,
+      "light_intensity": 521.4
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.9
+    }
+  },
+  {
+    "sensor_id": "SN-629",
+    "gateway_id": "GW-001",
+    "timestamp": "2026-01-12T23:59:53.909414",
+    "plant_type": "Corn",
+    "location": {
+      "lat": 33.5731,
+      "lon": -7.5898
+    },
+    "field": "Field-A",
+    "measurements": {
+      "soil_moisture": 47.16,
+      "temperature": 17.68,
+      "humidity": 61.27,
+      "ph_level": 7.17,
+      "light_intensity": 440.7
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.91
+    }
+  },
+  {
+    "sensor_id": "SN-584",
+    "gateway_id": "GW-002",
+    "timestamp": "2026-01-12T23:42:53.909414",
+    "plant_type": "Tomato",
+    "location": {
+      "lat": 33.5745,
+      "lon": -7.591
+    },
+    "field": "Field-B",
+    "measurements": {
+      "soil_moisture": 14.6,
+      "temperature": 37.48,
+      "humidity": 74.59,
+      "ph_level": 6.99,
+      "light_intensity": 215.9
+    },
+    "disease_info": {
+      "detected": "Healthy",
+      "confidence": 0.92
+    }
+  }
+]

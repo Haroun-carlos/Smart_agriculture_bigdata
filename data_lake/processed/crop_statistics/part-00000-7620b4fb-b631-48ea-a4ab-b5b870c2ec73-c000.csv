@@ -1,0 +1,5 @@
+plant_type,sample_count,avg_humidity,avg_temp,avg_soil_moisture,avg_ph,avg_light,min_temp,max_temp,stddev_moisture
+Grape,327,57.59,26.73,40.38,6.61,714.1,15.17,37.89,18.14
+Potato,337,57.28,26.21,40.66,6.64,702.5,15.02,37.95,17.09
+Corn,319,60.68,26.4,39.89,6.65,719.9,15.03,37.89,16.87
+Tomato,317,58.39,27.03,39.44,6.62,688.9,15.03,37.93,17.44

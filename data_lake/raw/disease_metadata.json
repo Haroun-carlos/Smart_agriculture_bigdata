@@ -1,0 +1,234 @@
+{
+  "Tomato": [
+    {
+      "name": "Healthy",
+      "probability": 0.7,
+      "conditions": {
+        "humidity": [
+          40,
+          70
+        ],
+        "temp": [
+          18,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Early Blight",
+      "probability": 0.12,
+      "conditions": {
+        "humidity": [
+          70,
+          90
+        ],
+        "temp": [
+          24,
+          29
+        ]
+      }
+    },
+    {
+      "name": "Late Blight",
+      "probability": 0.08,
+      "conditions": {
+        "humidity": [
+          75,
+          95
+        ],
+        "temp": [
+          15,
+          25
+        ]
+      }
+    },
+    {
+      "name": "Leaf Mold",
+      "probability": 0.06,
+      "conditions": {
+        "humidity": [
+          80,
+          95
+        ],
+        "temp": [
+          22,
+          27
+        ]
+      }
+    },
+    {
+      "name": "Septoria Leaf Spot",
+      "probability": 0.04,
+      "conditions": {
+        "humidity": [
+          70,
+          90
+        ],
+        "temp": [
+          20,
+          25
+        ]
+      }
+    }
+  ],
+  "Potato": [
+    {
+      "name": "Healthy",
+      "probability": 0.75,
+      "conditions": {
+        "humidity": [
+          40,
+          65
+        ],
+        "temp": [
+          15,
+          25
+        ]
+      }
+    },
+    {
+      "name": "Early Blight",
+      "probability": 0.1,
+      "conditions": {
+        "humidity": [
+          65,
+          85
+        ],
+        "temp": [
+          22,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Late Blight",
+      "probability": 0.15,
+      "conditions": {
+        "humidity": [
+          75,
+          95
+        ],
+        "temp": [
+          10,
+          20
+        ]
+      }
+    }
+  ],
+  "Corn": [
+    {
+      "name": "Healthy",
+      "probability": 0.72,
+      "conditions": {
+        "humidity": [
+          40,
+          70
+        ],
+        "temp": [
+          20,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Common Rust",
+      "probability": 0.13,
+      "conditions": {
+        "humidity": [
+          70,
+          90
+        ],
+        "temp": [
+          16,
+          23
+        ]
+      }
+    },
+    {
+      "name": "Gray Leaf Spot",
+      "probability": 0.1,
+      "conditions": {
+        "humidity": [
+          75,
+          95
+        ],
+        "temp": [
+          22,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Northern Leaf Blight",
+      "probability": 0.05,
+      "conditions": {
+        "humidity": [
+          70,
+          90
+        ],
+        "temp": [
+          18,
+          27
+        ]
+      }
+    }
+  ],
+  "Grape": [
+    {
+      "name": "Healthy",
+      "probability": 0.68,
+      "conditions": {
+        "humidity": [
+          40,
+          65
+        ],
+        "temp": [
+          20,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Black Rot",
+      "probability": 0.15,
+      "conditions": {
+        "humidity": [
+          75,
+          95
+        ],
+        "temp": [
+          20,
+          27
+        ]
+      }
+    },
+    {
+      "name": "Esca (Black Measles)",
+      "probability": 0.1,
+      "conditions": {
+        "humidity": [
+          60,
+          80
+        ],
+        "temp": [
+          25,
+          32
+        ]
+      }
+    },
+    {
+      "name": "Leaf Blight",
+      "probability": 0.07,
+      "conditions": {
+        "humidity": [
+          70,
+          90
+        ],
+        "temp": [
+          22,
+          29
+        ]
+      }
+    }
+  ]
+}
